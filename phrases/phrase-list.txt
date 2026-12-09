@@ -1,0 +1,328 @@
+BioLink — 326 готовых формулировок
+
+1. Describe
+2. Explain
+3. Suggest
+4. State
+5. Identify
+6. Calculate
+7. Compare
+8. Predict
+9. A student investigated the effect of ...
+10. A student investigated ...
+11. Some students investigated ...
+12. A student carried out an investigation into ...
+13. The student set up the apparatus shown in Fig. ...
+14. Plan an investigation to determine the effect of ...
+15. Plan an investigation to find out ...
+16. Plan an investigation to compare ...
+17. Describe how you would ...
+18. Describe how the student could ...
+19. Explain why the student ...
+20. Suggest why ...
+21. Suggest how the student could ...
+22. Suggest the purpose of ...
+23. Explain your answer.
+24. Use the data in the table to support your answer.
+25. Identify the independent variable in this investigation.
+26. Identify the dependent variable in this investigation.
+27. State two variables that should be kept constant.
+28. State three variables that should be kept constant.
+29. Suggest how the student could keep the temperature constant.
+30. Explain why it is important to keep the temperature constant.
+31. Suggest a suitable control for this investigation.
+32. Explain why a control was used.
+33. Explain why the student repeated the investigation.
+34. Suggest how the student could make the results more reliable.
+35. Suggest how the student could make the results more accurate.
+36. Identify the anomalous result.
+37. Suggest a reason for the anomalous result.
+38. State a hypothesis that the student could test.
+39. State a conclusion for these results.
+40. Describe the trend shown in the graph.
+41. Describe the results shown in the table.
+42. Identify one source of error in this investigation.
+43. Identify two sources of error in this investigation.
+44. Suggest one improvement to this investigation.
+45. Suggest two improvements to the method.
+46. Identify one hazard and suggest a precaution.
+47. Prepare a table to record your results.
+48. Record your results in Table ...
+49. Complete Table ...
+50. Plot a graph of the data in Table ...
+51. Construct a bar chart to show ...
+52. Draw a line of best fit.
+53. Join the points with ruled straight lines.
+54. Use your graph to estimate ...
+55. Show on the graph how you obtained your answer.
+56. Calculate the mean ...
+57. Calculate the rate of ...
+58. Calculate the percentage change in ...
+59. Calculate the percentage of seeds that germinated.
+60. Calculate the magnification of your drawing.
+61. Calculate the actual length of ...
+62. Measure the length of line ...
+63. Estimate the area of the leaf.
+64. Show your working.
+65. Give your answer to one decimal place.
+66. Give your answer to the nearest whole number.
+67. Give your answer to two significant figures.
+68. Make a large drawing of ...
+69. Label ... on your drawing.
+70. Describe how you would test a sample for ...
+71. Benedict's solution
+72. iodine solution
+73. biuret solution
+74. DCPIP solution
+75. ethanol emulsion test
+76. brick-red precipitate
+77. blue-black
+78. Which statement is correct?
+79. Which statements are correct?
+80. Which row is correct?
+81. Which row shows ...
+82. Which of the following ...
+83. What is the magnification of ...
+84. What happens to ...
+85. The diagram shows ...
+86. The graph shows ...
+87. The table shows ...
+88. The results are shown in the table.
+89. The photograph shows ...
+90. A)
+91. B)
+92. C)
+93. D)
+94. (1 mark)
+95. (2 marks)
+96. (3 marks)
+97. (4 marks)
+98. (6 marks)
+99. (n marks)
+100. [n]
+101. um
+102. cm3
+103. mm3
+104. mm per min
+105. ->
+106. x (times)
+107. potometer
+108. capillary tube
+109. air bubble
+110. petroleum jelly
+111. cobalt chloride paper
+112. rate of transpiration
+113. rate of water uptake
+114. celery stalk
+115. light intensity
+116. wind speed
+117. water bath
+118. measuring cylinder
+119. boiled seeds
+120. independent variable
+121. dependent variable
+122. controlled variables
+123. Define the term asexual reproduction
+124. Define the term sexual reproduction
+125. Define the term fertilisation
+126. Define the term pollination
+127. Define the term self-pollination
+128. Define the term cross-pollination
+129. State what is meant by the term gamete
+130. State what is meant by the term zygote
+131. State what is meant by the term haploid nucleus
+132. State what is meant by the term diploid nucleus
+133. State what is meant by the term germination
+134. Describe asexual reproduction in
+135. Describe how the plant in Fig. ... reproduces asexually
+136. State one advantage of asexual reproduction
+137. State one disadvantage of asexual reproduction
+138. State one advantage of sexual reproduction
+139. State one disadvantage of sexual reproduction
+140. Discuss the advantages and disadvantages of
+141. to a population of a species in the wild
+142. to crop production
+143. Explain why the offspring are genetically identical
+144. Explain why the offspring are genetically different
+145. Explain how sexual reproduction helps a species to adapt to a changing environment
+146. Compare asexual and sexual reproduction
+147. binary fission
+148. genetically identical
+149. runners, bulbs, tubers and rhizomes
+150. Fig. ... shows
+151. Fig. ... shows a section through a flower
+152. Fig. ... shows a wind-pollinated flower
+153. Table ... shows
+154. Name the part labelled ...
+155. Name the parts labelled A to ...
+156. Identify the structure labelled ...
+157. State the function of the part labelled ...
+158. State the function of the
+159. Using information from Fig. ...
+160. Use evidence from Fig. ... to
+161. insect-pollinated flower
+162. wind-pollinated flower
+163. stamen (anther and filament)
+164. carpel (stigma, style and ovary)
+165. nectary
+166. feathery stigma
+167. male gamete
+168. female gamete
+169. Describe the process of pollination
+170. Describe how the flower is pollinated by insects
+171. Explain how the flower is adapted for insect pollination
+172. Explain how the flower is adapted for wind pollination
+173. Suggest how the flower in Fig. ... is pollinated
+174. Compare wind-pollinated and insect-pollinated flowers
+175. Compare the pollen grains of insect-pollinated and wind-pollinated flowers
+176. State two differences between ... and ...
+177. Describe the implications to a species of self-pollination
+178. Describe the implications to a species of cross-pollination
+179. Suggest why the stigma is feathery
+180. Suggest why the anthers hang outside the flower
+181. Suggest why wind-pollinated flowers produce large amounts of pollen
+182. Suggest how the flower prevents self-pollination
+183. Describe the growth of the pollen tube and its role in fertilisation
+184. Describe how fertilisation takes place in a flowering plant
+185. Explain the difference between pollination and fertilisation
+186. pollen nucleus
+187. ovule nucleus
+188. micropyle
+189. Describe what happens to the flower after fertilisation
+190. State which part of the flower develops into the fruit
+191. State which part of the flower develops into the seed
+192. testa (seed coat)
+193. cotyledons
+194. plumule and radicle
+195. Describe how the seed is adapted for wind dispersal
+196. Describe how the fruit is adapted for animal dispersal
+197. Explain why seed dispersal is important
+198. Suggest how the seed in Fig. ... is dispersed
+199. A student investigated the conditions needed for germination.
+200. The student set up four test tubes as shown in Fig. ...
+201. damp cotton wool
+202. boiled, cooled water with a layer of oil
+203. The tube was placed in a fridge at ... deg C
+204. The tubes were left for ... days
+205. at ... deg C
+206. deg C
+207. Explain why ... is needed for germination
+208. State the conditions needed for germination
+209. Explain why light is not needed for germination
+210. Explain why the seeds in tube ... did not germinate
+211. Predict the result for tube ...
+212. State which tube is the control
+213. Explain the purpose of the control tube
+214. Explain why the water was boiled and then cooled
+215. Explain why a layer of oil was added to the water
+216. State one variable that should be kept constant
+217. Identify the independent variable
+218. Identify the dependent variable
+219. Suggest how the reliability of the results could be improved
+220. Suggest one improvement to the investigation
+221. Calculate the percentage of seeds that germinated
+222. Suggest why the seeds do not germinate in waterlogged soil
+223. Suggest why farmers use cuttings to produce new plants
+224. Suggest why a farmer might grow plants from cuttings rather than from seeds
+225. Suggest why a plant that self-pollinates is less able to survive a new disease
+226. Suggest one advantage to the plant of self-pollination
+227. Suggest one disadvantage to the plant of self-pollination
+228. State the functions of xylem
+229. State the function of phloem
+230. Describe the structure of a xylem vessel
+231. Explain how the structure of xylem vessels is related to their function
+232. State two differences between xylem and phloem
+233. Name the tissue that transports water and mineral ions
+234. Name the tissue that transports sucrose and amino acids
+235. phloem
+236. vascular bundle
+237. water and mineral ions
+238. sucrose and amino acids
+239. dead, hollow cells joined end to end
+240. Name the tissue labelled
+241. Describe the position of the xylem and phloem in a root
+242. Describe the position of the xylem and phloem in a stem
+243. Describe the position of the xylem and phloem in a leaf
+244. The diagram shows a transverse section of a
+245. in a transverse section of the root
+246. the X-shaped tissue in the centre of the root
+247. the tissue between the arms of the xylem
+248. on the outside of the vascular bundle
+249. on the inside of the vascular bundle
+250. in the midrib of the leaf
+251. on the upper side of the vein
+252. on the lower side of the vein
+253. Explain how root hair cells are adapted for absorbing water and mineral ions
+254. Explain how water enters a root hair cell
+255. Explain how mineral ions are absorbed by root hair cells
+256. Describe the pathway taken by water from the soil to the leaves
+257. root hair cell -> root cortex cells -> xylem -> mesophyll cells
+258. by osmosis
+259. by active transport
+260. partially permeable membrane
+261. down a water potential gradient
+262. against a concentration gradient
+263. Describe how you could investigate the pathway of water through a plant
+264. The cut end of a celery stalk was placed in
+265. eosin (red dye)
+266. A thin section of the stem was cut and observed
+267. Describe where the dye is seen in the cut section
+268. Define the term transpiration
+269. What is meant by the term transpiration?
+270. Explain how water moves up the xylem
+271. Explain how the large internal surface area of the leaf affects transpiration
+272. water vapour
+273. evaporates from the surfaces of the mesophyll cells
+274. into the air spaces
+275. diffuses out through the stomata
+276. mesophyll cells
+277. transpiration stream
+278. transpiration pull
+279. cohesion between water molecules
+280. Explain the effect of ... on the rate of transpiration
+281. Explain the effect of temperature on the rate of transpiration
+282. Explain the effect of humidity on the rate of transpiration
+283. Explain the effect of wind speed on the rate of transpiration
+284. Explain the effect of light intensity on the rate of transpiration
+285. Predict and explain the effect of
+286. Suggest why the rate of transpiration
+287. Describe and explain the results shown in the graph
+288. concentration gradient of water vapour
+289. Explain why a plant wilts
+290. more water is lost than is taken up
+291. flaccid
+292. A potometer was used to measure
+293. State what a potometer measures
+294. Explain why a potometer does not measure the rate of transpiration exactly
+295. Describe how to set up a potometer
+296. Explain why the shoot must be cut under water
+297. Explain why the apparatus must be airtight
+298. Explain why the leaves should be dry
+299. The air bubble moved ... mm in ... minutes
+300. The radius of the capillary tube is ... mm
+301. Calculate the rate of water uptake
+302. Calculate the volume of water taken up
+303. rate = distance moved / time taken
+304. volume = pi x r^2 x distance moved
+305. mm per minute
+306. mm3 per minute
+307. State two variables that should be kept constant
+308. Explain why the readings should be repeated
+309. Suggest how the investigation could be improved
+310. Plan an investigation into the effect of ... on transpiration
+311. The plant was weighed at the start and after ... hours
+312. Calculate the percentage change in mass
+313. Explain why the pot was covered with a plastic bag
+314. Leaves were coated with Vaseline on
+315. Vaseline (petroleum jelly)
+316. Explain the results of the experiment with Vaseline
+317. Define the term translocation
+318. What is meant by the term translocation?
+319. State what is meant by a source and a sink
+320. Explain why a storage organ can act as a source and as a sink
+321. from sources to sinks
+322. in both directions
+323. Describe how plants in dry places are adapted to reduce water loss
+324. Explain how ... reduces water loss
+325. waxy cuticle
+326. sunken stomata

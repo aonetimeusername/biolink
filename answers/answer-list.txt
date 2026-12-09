@@ -1,0 +1,1427 @@
+BioLink - 172 ready answers (OPTN -> Ready answers, or F4 then F4)
+
+1. Define the term asexual reproduction.
+   Asexual reproduction is a process resulting in the production of genetically identical offspring from one parent.
+   - one parent only
+   - no gametes are made / no fusion of gametes (no fertilisation)
+   - offspring are genetically identical to the parent and to each other
+   Avoid: "offspring look the same" - write "genetically identical".
+
+2. Define the term sexual reproduction.
+   Sexual reproduction is a process involving the fusion of the nuclei of two gametes to form a zygote and the production of offspring that are genetically different from each other.
+   - fusion of the nuclei of two gametes (fertilisation)
+   - a zygote is formed
+   - offspring are genetically different from each other
+   Avoid: "two parents mix" - write fusion of the nuclei of gametes.
+
+3. Define the term fertilisation.
+   Fertilisation is the fusion of the nuclei of two gametes (a male and a female gamete) to form a zygote.
+   - in a flowering plant: the pollen nucleus fuses with the ovule nucleus, inside the ovule
+   - the zygote is diploid
+   Avoid: confusing it with pollination; the nuclei fuse, not the whole pollen grain.
+
+4. Define the term pollination.
+   Pollination is the transfer of pollen grains from the anther to the stigma.
+   - carried by insects (or other animals) or by the wind
+   - it happens before fertilisation
+   Avoid: "pollen goes to the ovary/ovule" or calling it fertilisation.
+
+5. Define the term self-pollination.
+   Self-pollination is the transfer of pollen grains from the anther of a flower to the stigma of the same flower or a different flower on the same plant.
+   - only one parent plant is involved
+   Avoid: calling it asexual - it is still sexual reproduction (gametes fuse), but it gives less variation.
+
+6. Define the term cross-pollination.
+   Cross-pollination is the transfer of pollen grains from the anther of a flower to the stigma of a flower on a different plant of the same species.
+   - two parent plants are involved
+   - needs a pollinator (e.g. insect) or the wind
+   Avoid: leaving out "on a different plant" or "of the same species".
+
+7. State what is meant by a gamete.
+   - a sex cell (reproductive cell)
+   - with a haploid nucleus (a single set of chromosomes)
+   - which fuses with another gamete at fertilisation
+   - in flowering plants the male gamete (nucleus) is in the pollen grain and the female gamete (egg cell) is in the ovule
+
+8. State what is meant by a zygote.
+   - the cell formed when the nuclei of two gametes fuse at fertilisation
+   - it has a diploid nucleus
+   - it divides by mitosis to form an embryo
+   - in a flowering plant the zygote forms inside the ovule, and the embryo becomes part of the seed
+
+9. State what is meant by a haploid nucleus.
+   - a nucleus containing a single set of chromosomes (one chromosome from each pair)
+   - half the number of chromosomes of a body cell
+   - found in gametes, e.g. the male nucleus in a pollen grain and the egg cell in an ovule
+
+10. State what is meant by a diploid nucleus.
+   - a nucleus containing two sets of chromosomes (chromosomes in pairs)
+   - one set came from each gamete (parent)
+   - found in the zygote and in body cells
+
+11. Explain why gametes need to be haploid.
+   - at fertilisation the nuclei of two gametes fuse
+   - haploid + haploid gives a diploid zygote
+   - so the chromosome number stays the same from one generation to the next
+   - if gametes were diploid the chromosome number would double every generation
+
+12. Describe asexual reproduction in bacteria.
+   - bacteria reproduce by binary fission
+   - the circular DNA (chromosome) is copied
+   - the cell grows and then divides into two
+   - each daughter cell gets one copy of the DNA
+   - the two daughter cells are genetically identical
+   - in good conditions this can happen very quickly, e.g. every 20 minutes
+
+13. Describe how fungi reproduce asexually using spores.
+   - a fungus (e.g. bread mould) grows sporangia on upright hyphae
+   - many spores are made inside each sporangium
+   - the sporangium bursts and releases the spores
+   - spores are tiny and light, so they are dispersed by air currents (wind)
+   - a spore that lands on a suitable food source (warm, moist) germinates and grows new hyphae
+   - the spores are genetically identical to the parent
+
+14. Describe how potato plants reproduce asexually.
+   - potato plants form tubers
+   - a tuber is a swollen underground stem
+   - it stores starch, made from sugars sent down from the leaves
+   - the parent plant dies back in winter
+   - buds (eyes) on the tuber grow into new shoots, using the stored food
+   - each new plant is genetically identical to the parent
+   Avoid: calling a tuber a root - it is a stem.
+
+15. Describe how strawberry plants reproduce asexually using runners.
+   - the parent plant grows runners: horizontal stems along the soil surface
+   - at points (nodes) along the runner, roots grow down and a shoot with leaves grows up
+   - the new plantlet is supplied with food by the parent at first
+   - the runner later dies / breaks, leaving an independent plant
+   - the new plants are genetically identical to the parent
+
+16. State three methods of asexual reproduction in plants.
+   Any three, with an example:
+   - runners (horizontal stems above ground), e.g. strawberry
+   - bulbs (short stem with swollen food-storing leaves), e.g. onion, daffodil
+   - tubers (swollen underground stems), e.g. potato
+   - rhizomes (horizontal underground stems), e.g. ginger, iris
+   - cuttings (a piece of stem grows roots), used by gardeners and farmers
+   All give offspring that are genetically identical to the parent.
+
+17. Explain why offspring produced by asexual reproduction are genetically identical.
+   - there is only one parent, so all the genetic material comes from that parent
+   - no gametes are made / no fertilisation (no fusion of gametes)
+   - cells divide by mitosis, which makes exact copies of the DNA
+   - so the offspring have the same genes / alleles as the parent and each other
+   - any differences are caused only by the environment (or a rare mutation)
+
+18. State two advantages of asexual reproduction to a species in the wild.
+   - only one parent is needed, so no need to find a mate
+   - no need for pollinators / pollination
+   - it is quick, so the population can grow rapidly when conditions are good
+   - offspring keep all the useful features of a parent that is well adapted to that environment
+   - less energy is used (no flowers, nectar or gametes needed)
+   - offspring grow near the parent, where conditions are known to be suitable
+
+19. State two disadvantages of asexual reproduction to a species in the wild.
+   - little or no genetic variation in the population
+   - so the species is less able to adapt to a change in the environment
+   - all may be killed by the same disease, pest or change in climate
+   - offspring grow close to the parent, so they compete for light, water and mineral ions
+   - harmful features (alleles) are passed on to all offspring
+
+20. Discuss the advantages and disadvantages of asexual reproduction in crop production.
+   Advantages:
+   - all plants are genetically identical to a parent with desired features (e.g. high yield)
+   - the crop is uniform: same size, ripens at the same time, easier to harvest and sell
+   - quicker than growing plants from seed
+   - no pollination needed
+   Disadvantages:
+   - no variation, so a new disease or pest could destroy the whole crop
+   - the crop cannot adapt to changes in climate
+   - no new varieties are produced
+
+21. State two advantages of sexual reproduction to a species.
+   - offspring show genetic variation
+   - so some may be better adapted to a change in the environment (e.g. a new disease)
+   - these survive and reproduce: natural selection, so the species can adapt / evolve
+   - seeds can be dispersed, so offspring colonise new areas and avoid competing with the parent
+   - seeds can survive bad conditions (dormancy)
+
+22. State two disadvantages of sexual reproduction to a species.
+   - usually two parents are needed (for cross-pollination)
+   - depends on pollinators (insects) or the wind, so pollination may fail
+   - slower than asexual reproduction
+   - uses more energy (making flowers, nectar, pollen and seeds)
+   - offspring may not keep the useful features of a well-adapted parent
+   - many seeds are wasted because they land where they cannot grow
+
+23. Discuss the advantages and disadvantages of sexual reproduction in crop production.
+   Advantages:
+   - variation allows new varieties to be produced (selective breeding)
+   - e.g. varieties resistant to disease, drought or pests, or with a higher yield
+   - seeds are easy to store and transport, and can be kept for a long time
+   Disadvantages:
+   - offspring vary, so the crop is less uniform (different sizes, ripen at different times)
+   - useful features of the parent may be lost
+   - slower; needs pollination, which may fail if there are few insects
+
+24. Compare asexual and sexual reproduction.
+   Asexual v sexual:
+   - parents: one v usually two (one if self-pollinated)
+   - gametes: none made v gametes made
+   - fertilisation: none v nuclei of gametes fuse
+   - offspring: genetically identical v genetically different
+   - variation: none (little) v variation
+   - speed: faster v slower
+   - coping with change: poor v better (natural selection)
+   Avoid: one-sided answers - give both sides for each point.
+
+25. Explain why offspring produced by sexual reproduction are genetically different.
+   - each offspring gets genetic material from two gametes (usually two parents)
+   - gametes are made by meiosis, so each gamete has a different combination of alleles
+   - fertilisation is random: any male gamete can fuse with any female gamete
+   - so each zygote has a new combination of alleles
+
+26. Explain how sexual reproduction helps a species survive a change in the environment.
+   - sexual reproduction produces genetic variation among the offspring
+   - when the environment changes (e.g. new disease, drought), some individuals have features (alleles) that make them better adapted
+   - these individuals survive and reproduce
+   - they pass on the useful alleles to their offspring
+   - over many generations the population becomes adapted (natural selection)
+   - so the species is less likely to become extinct
+
+27. Name the parts labelled on a diagram of an insect-pollinated flower.
+   Name by position (and function):
+   - sepal: green, outermost, at the base; protects the bud
+   - petal: large, coloured, inside the sepals; attracts insects
+   - nectary: at the base of the petals; makes nectar
+   - anther: top of a stamen; makes pollen
+   - filament: stalk of a stamen; holds the anther up
+   - stigma: top of the central carpel; receives pollen
+   - style: stalk under the stigma; pollen tube grows down it
+   - ovary: swollen base of the carpel; contains ovules
+   - ovule: small and round, inside the ovary; contains the female gamete
+   - receptacle: top of the flower stalk; holds the parts
+
+28. State the functions of the sepals and the petals.
+   - sepals: protect the flower while it is a bud
+   - petals: large, brightly coloured (often scented) to attract insects for pollination
+   - petals may have guide lines that lead insects to the nectar
+   - petals give insects a landing platform
+
+29. State the functions of the anther and the filament.
+   - the stamen is the male part: anther + filament
+   - anther: produces pollen grains (which contain the male gametes)
+   - the anther splits open to release the pollen
+   - filament: holds the anther up in a position where pollen can be picked up by insects (or the wind)
+
+30. State the functions of the stigma, style, ovary and ovules.
+   - the carpel is the female part: stigma + style + ovary
+   - stigma: receives pollen grains (sticky in insect-pollinated flowers)
+   - style: holds the stigma up; the pollen tube grows down through it
+   - ovary: contains and protects the ovules; becomes the fruit after fertilisation
+   - ovule: contains the female gamete (egg cell); becomes the seed after fertilisation
+
+31. State the function of the nectary.
+   - the nectary produces nectar, a sugary liquid
+   - nectar is food for insects, so it attracts them to the flower
+   - while feeding, insects brush against the anthers and pick up pollen
+   - they carry it to the stigma of a flower on another plant (cross-pollination)
+   - the nectary is at the base of the petals, so the insect must push past the anthers and stigma
+
+32. Describe the features of an insect-pollinated flower.
+   - large, brightly coloured petals to attract insects
+   - scent and nectar (nectaries) to attract insects
+   - anthers inside the flower, firmly attached, so insects brush against them
+   - stigma inside the flower and sticky, so pollen from the insect sticks to it
+   - smaller amounts of pollen
+   - pollen grains larger, with a sticky or spiky surface that sticks to insects
+   - may have guide lines on the petals leading to the nectar
+
+33. Describe how a wind-pollinated flower is adapted for pollination.
+   - small, dull (green) petals or none; no need to attract insects
+   - no scent and no nectar
+   - anthers hang outside the flower on long, thin filaments, loosely attached, so the wind shakes pollen out
+   - stigmas hang outside the flower, large and feathery, to catch pollen from the air
+   - very large amounts of pollen, because most is wasted
+   - pollen grains small, light and smooth, so they are carried far by the wind
+
+34. Compare wind-pollinated and insect-pollinated flowers.
+   Insect-pollinated v wind-pollinated:
+   - petals: large, brightly coloured v small, dull / green or none
+   - scent and nectar: present v absent
+   - anthers: inside the flower, firmly attached v hanging outside, loose, on long filaments
+   - stigma: inside, sticky, not feathery v outside, large, feathery
+   - amount of pollen: small v very large
+   - pollen grains: large, sticky / spiky v small, light, smooth
+   Avoid: describing only one type - give both sides of each point.
+
+35. Compare the pollen grains of insect-pollinated and wind-pollinated flowers.
+   Insect-pollinated pollen:
+   - larger and heavier
+   - sticky or spiky / rough surface, so it sticks to insect bodies
+   - produced in smaller amounts
+   Wind-pollinated pollen:
+   - smaller and lighter, so it is carried far by the wind
+   - smooth, dry surface, so grains do not stick together
+   - produced in very large amounts
+
+36. Name the parts labelled on a diagram of a wind-pollinated flower.
+   Name by position (and function):
+   - anther: hangs outside the flower on a long thin filament; releases pollen into the wind
+   - filament: long, thin, flexible stalk; lets the anther swing in the wind
+   - stigma: large, feathery, hanging outside the flower; traps pollen from the air
+   - ovary: in the middle at the base of the flower; contains the ovule
+   - small green leaf-like parts (bracts) around the flower; protect it
+   A grass flower has no large petals, no nectary and no scent.
+
+37. Suggest why wind-pollinated flowers produce very large numbers of pollen grains.
+   - pollen is carried randomly by the wind
+   - most pollen grains do not land on a stigma of the same species
+   - so most are wasted
+   - producing large amounts increases the chance that some reach a stigma
+   - so pollination (and then fertilisation) is more likely
+
+38. Describe the implications to a species of self-pollination.
+   - less genetic variation in the offspring (only one parent)
+   - so the species is less able to adapt to a change in the environment (e.g. a new disease)
+   - inbreeding: harmful recessive alleles are more likely to be expressed
+   - but no pollinator or second plant is needed
+   - so pollination is more reliable, e.g. when insects are scarce or plants are far apart
+   - useful features of a well-adapted parent are more likely to be kept
+   Avoid: "offspring are genetically identical" - it is still sexual, so there is some variation.
+
+39. Describe the implications to a species of cross-pollination.
+   - more genetic variation in the offspring (genes from two parents)
+   - so the species is more able to adapt to a change in the environment
+   - natural selection can act on the variation
+   - but it depends on pollinators (insects) or the wind, so pollination may fail
+   - plants of the same species must be growing nearby
+   - more pollen is wasted; more energy is used making nectar, scent, petals or lots of pollen
+
+40. Suggest why a plant that self-pollinates is less able to survive a new disease.
+   - self-pollination gives little genetic variation
+   - offspring are genetically very similar to each other and to the parent
+   - so few or none are likely to have alleles for resistance to the new disease
+   - all the plants are likely to be affected / killed
+   - so the population may die out
+   With cross-pollination there is more variation, so some plants may be resistant, survive and reproduce.
+
+41. Describe the growth of the pollen tube and its role in fertilisation.
+   - a pollen grain lands on a stigma of the same species
+   - it grows a pollen tube
+   - the tube grows down through the style to the ovary (secreting enzymes that digest a path)
+   - it grows towards an ovule and enters through the micropyle
+   - the pollen (male) nucleus moves down the tube
+   - the tip of the tube opens and releases the pollen nucleus into the ovule
+   - the pollen nucleus fuses with the ovule (female) nucleus: fertilisation, forming a zygote
+   Avoid: "the pollen grain travels to the ovule" - the grain stays on the stigma; only its nucleus goes down the tube.
+
+42. Explain the difference between pollination and fertilisation.
+   - pollination: transfer of pollen grains from the anther to the stigma
+   - fertilisation: fusion of the pollen nucleus with the ovule nucleus (nuclei of two gametes)
+   - pollination happens first, on the stigma
+   - fertilisation happens later, inside the ovule in the ovary
+   - after pollination a pollen tube grows, which allows fertilisation
+   Avoid: using the two words as if they mean the same thing.
+
+43. Name the parts labelled on a diagram of a pollen tube growing into an ovule.
+   Name by position (and function):
+   - pollen grain: on top of the stigma; grows the pollen tube
+   - stigma: top of the carpel; receives pollen
+   - pollen tube: long tube down through the style; carries the pollen nucleus
+   - style: stalk joining the stigma to the ovary
+   - ovary: swollen base; contains the ovules
+   - ovule: round structure inside the ovary; becomes the seed
+   - micropyle: small gap in the ovule wall where the tube enters
+   - pollen (male) nucleus: at the tip of the tube
+   - ovule (female) nucleus / egg cell: inside the ovule, near the micropyle
+
+44. Describe what happens to the parts of a flower after fertilisation.
+   - the zygote divides (by mitosis) to form an embryo
+   - the ovule develops into the seed
+   - the ovule wall becomes the seed coat (testa)
+   - a food store forms in the seed (e.g. in the cotyledons)
+   - the ovary develops into the fruit; the ovary wall becomes the fruit wall
+   - petals, sepals and stamens wither and fall off; the stigma and style wither
+   Avoid: swapping them - ovule -> seed, ovary -> fruit.
+
+45. Name the parts labelled on a diagram of a seed.
+   Name by position (and function):
+   - testa (seed coat): tough outer layer; protects the embryo
+   - micropyle: tiny hole in the testa; lets water in for germination
+   - cotyledon: large, thick seed leaf, most of the seed; food store
+   - plumule: small embryo shoot between the cotyledons; grows into the shoot
+   - radicle: small embryo root, pointing towards the micropyle; grows into the first root
+   - hilum: scar on the testa where the seed was attached
+   Embryo = plumule + radicle (+ cotyledons).
+
+46. State the function of the cotyledons in a seed.
+   - cotyledons store food (e.g. starch, protein, oil) for the embryo
+   - the food is used during germination, until the seedling's leaves can photosynthesise
+   - enzymes (e.g. amylase) break down the stored starch to sugars
+   - the sugars move to the plumule and radicle and are used in respiration to release energy for growth
+   - in some seeds the cotyledons grow above the ground and photosynthesise for a short time
+
+47. Explain why it is important for seeds to be dispersed.
+   - seeds are carried away from the parent plant
+   - this reduces competition with the parent (and with each other)
+   - for light, water and mineral ions (and space)
+   - it allows the species to colonise new areas
+   - so the species is less likely to die out if one area becomes unsuitable
+   Avoid: "they compete for food" - plants compete for light, water and mineral ions.
+
+48. Describe how fruits and seeds are adapted for wind dispersal.
+   - light (small, low mass)
+   - large surface area, e.g. wings (sycamore) or a parachute of hairs (dandelion)
+   - wings make the fruit spin, which slows its fall
+   - so they stay in the air longer and are carried further from the parent
+   - some seeds are tiny, e.g. poppy seeds shaken out of the capsule by the wind
+
+49. Describe how fruits and seeds are adapted for animal dispersal.
+   Hooked fruits (e.g. burdock, goosegrass):
+   - hooks catch on animal fur or feathers
+   - carried away and later fall or are brushed off
+   Succulent (fleshy) fruits (e.g. tomato, blackberry, cherry):
+   - brightly coloured, sweet and juicy to attract animals
+   - animals eat the fruit; seeds have a tough coat so they are not digested
+   - seeds pass out in the faeces, far from the parent, which also act as a fertiliser
+
+50. State the conditions needed for the germination of seeds.
+   - water
+   - oxygen
+   - a suitable temperature (warmth)
+   Light is not needed by most seeds: they germinate in the dark, underground, using their food store.
+   Soil and carbon dioxide are not needed either.
+   Avoid: "air" instead of oxygen, or "heat" / "sunlight".
+
+51. Explain why water is needed for germination.
+   - water is absorbed (through the micropyle), so the seed swells
+   - this softens / splits the testa so the radicle and plumule can grow out
+   - water activates the enzymes in the seed
+   - enzymes break down (digest) the stored food, e.g. starch to sugars
+   - the dissolved food is transported to the growing embryo (radicle and plumule)
+   - cells need water to expand and grow (vacuoles fill)
+
+52. Explain why oxygen is needed for germination.
+   - oxygen is needed for aerobic respiration
+   - respiration releases energy from the stored food (sugars)
+   - energy is needed for growth: cell division and making new cells / proteins
+   - without oxygen only anaerobic respiration can happen, which releases much less energy, so the seed cannot germinate
+   Avoid: "respiration produces/makes energy" - write "releases energy".
+
+53. Explain why a suitable temperature is needed for germination.
+   - germination depends on enzymes (to digest stored food and for respiration)
+   - enzymes work best at their optimum temperature
+   - if too cold, molecules have less kinetic energy and collide less often, so enzymes work very slowly
+   - so germination is slow or does not happen (e.g. in a fridge)
+   - if too hot, enzymes are denatured and the embryo may be killed
+   Avoid: "enzymes are denatured by cold" - in the cold they are inactive (too slow), not denatured.
+
+54. Describe an experiment to investigate the conditions needed for germination.
+   Set up 4 test tubes, each with the same number (e.g. 10) of the same type of seed:
+   - A (control): damp cotton wool, room temperature (e.g. 20 deg C) - has water, oxygen and warmth
+   - B (no water): dry cotton wool, room temperature
+   - C (no oxygen): seeds in boiled, cooled water with a layer of oil on top, room temperature
+   - D (cold): damp cotton wool, in a fridge (about 4 deg C)
+   - leave for a few days (e.g. 3-5), then count the seeds that have germinated (radicle visible)
+   Expected: only A germinates, so water, oxygen and a suitable temperature are all needed.
+
+55. Explain why the water was boiled, cooled and covered with a layer of oil.
+   - boiling removes dissolved oxygen from the water
+   - the layer of oil stops oxygen from the air dissolving back into the water
+   - so the seeds have no oxygen (tests whether oxygen is needed)
+   - the water is cooled so it does not kill the seeds / denature their enzymes
+   - and so the temperature is the same as in the other tubes (fair test)
+   Avoid: "boiling kills bacteria" - here the reason is removing oxygen.
+
+56. Explain the purpose of the control tube in the germination experiment.
+   - the control has all three conditions: water, oxygen and a suitable temperature (damp cotton wool, room temperature)
+   - it shows that the seeds are able to germinate (alive / viable)
+   - the other tubes are compared with it
+   - so a lack of germination in another tube is due to the missing condition only
+   Avoid: "the control has nothing in it" or "the control has no seeds".
+
+57. State the variables that should be kept the same in the germination experiment.
+   - same type (species) of seed
+   - same number of seeds in each tube
+   - seeds of the same size / age
+   - same volume of water (where water is given)
+   - same amount of cotton wool, same size of tube
+   - same time before counting
+   - same light: the fridge is dark, so keep the other tubes in a dark cupboard too
+   To improve reliability: use more seeds per tube, repeat, and calculate the mean or percentage germinated.
+
+58. Suggest why farmers use cuttings to produce new plants.
+   - offspring are genetically identical to the parent plant
+   - so all keep the parent's desired features (e.g. high yield, flower colour, taste)
+   - the crop is uniform, e.g. all ripen at the same time, easier to harvest
+   - quicker than growing plants from seed
+   - cheap and easy; many plants from one parent
+   - no pollination needed
+   Method: cut a shoot with leaves just below a node, dip it in rooting powder, plant in moist compost and cover with a plastic bag to reduce water loss.
+
+59. Suggest why seeds do not germinate in waterlogged soil.
+   - the air spaces between soil particles are filled with water
+   - so there is very little oxygen for the seeds
+   - the seeds cannot carry out aerobic respiration
+   - so not enough energy is released for germination / growth
+   Avoid: "too much water drowns the seed" - explain the lack of oxygen.
+
+60. State the functions of xylem.
+   - transports water from the roots to the stem and leaves
+   - transports mineral ions (e.g. nitrate ions, magnesium ions)
+   - helps to support the plant (walls strengthened with lignin)
+   - transport in xylem is in one direction only: upwards.
+
+61. State the function of phloem.
+   - transports sucrose and amino acids
+   - from sources (e.g. photosynthesising leaves)
+   - to sinks (e.g. roots, growing regions, fruits, storage organs)
+   - this process is called translocation
+   - phloem can transport up or down the plant (both directions).
+   Avoid: phloem carries sucrose, not glucose and not starch.
+
+62. Describe the structure of a xylem vessel.
+   - made of dead cells
+   - cells joined end to end
+   - no cross walls / end walls (they break down)
+   - forming a long, continuous, hollow tube
+   - no cell contents (no cytoplasm, no nucleus)
+   - thick walls strengthened with lignin
+   - (pits in the walls let water move sideways).
+
+63. Explain how the structure of xylem vessels is related to their function.
+   - no cell contents / hollow: water flows through easily
+   - no cross walls: forms a continuous tube from root to leaf
+   - so water moves up as an unbroken column
+   - thick walls with lignin: strong, help to support the plant
+   - lignin stops the vessels collapsing when water is pulled up
+   - lignin is waterproof, so water stays inside the vessel.
+
+64. State two differences between xylem and phloem.
+   - xylem carries water and mineral ions; phloem carries sucrose and amino acids
+   - xylem: one direction (upwards); phloem: both directions (up and down)
+   - xylem vessels are dead cells; phloem is made of living cells
+   - xylem walls contain lignin; phloem walls do not
+   - xylem has no cross walls; phloem has sieve plates (cross walls with pores)
+   - xylem helps support the plant; phloem does not.
+
+65. Describe the position of the xylem and phloem in a root.
+   - xylem is in the centre of the root
+   - xylem forms an X shape / star shape
+   - phloem is in groups between the arms of the xylem
+   - both are in the central vascular tissue, surrounded by the cortex.
+
+66. Describe the position of the xylem and phloem in a stem.
+   - xylem and phloem are in vascular bundles
+   - the vascular bundles are in a ring near the outside of the stem
+   - phloem is on the outside of each bundle
+   - xylem is on the inside of each bundle (towards the centre)
+   - (the centre of the stem is packing tissue / pith).
+
+67. Describe the position of the xylem and phloem in a leaf.
+   - in the veins (vascular bundles), e.g. in the midrib
+   - xylem is on the upper side of the vein (towards the upper surface)
+   - phloem is on the lower side of the vein (towards the lower surface).
+
+68. Name the tissue labelled X, the star-shaped tissue in the centre of a root.
+   - xylem
+   (The tissue between the arms of the star is phloem.)
+
+69. Name the tissue labelled Y, on the outside of a vascular bundle in a stem.
+   - phloem
+   (The tissue on the inside of the bundle, towards the centre, is xylem.)
+
+70. Name the tissue labelled Z, on the upper side of a vein in a leaf.
+   - xylem
+   (The tissue on the lower side of the vein is phloem.)
+
+71. Explain how root hair cells are adapted for absorbing water and mineral ions.
+   - long, thin extension (the hair) gives a large surface area
+   - so more water and mineral ions are absorbed (faster)
+   - many root hairs, so a very large total surface area
+   - hair grows between soil particles, in contact with soil water
+   - many mitochondria: release energy for active transport of ions
+   - thin cell wall: short distance for absorption.
+
+72. Explain how water enters a root hair cell.
+   - by osmosis
+   - soil water has a higher water potential than the cell sap
+   - (soil water is a more dilute solution than the cell contents)
+   - water moves down the water potential gradient
+   - through the partially permeable cell membrane.
+   Avoid: water does not enter by active transport; that is for ions.
+
+73. Explain how mineral ions are absorbed by root hair cells.
+   - by active transport
+   - against a concentration gradient
+   - (ion concentration is lower in the soil than in the cell)
+   - using carrier proteins in the cell membrane
+   - needs energy released by respiration
+   - so root hair cells have many mitochondria and need oxygen.
+   Avoid: mineral ions do not enter by osmosis.
+
+74. Suggest why plants in waterlogged soil take up fewer mineral ions.
+   - air spaces in the soil are filled with water, so little oxygen
+   - less aerobic respiration in root cells
+   - less energy released
+   - active transport of mineral ions needs energy
+   - so fewer mineral ions are absorbed.
+
+75. Describe the pathway taken by water from the soil to the leaves.
+   - water enters the root hair cell (by osmosis)
+   - passes through the root cortex cells
+   - into the xylem (in the centre of the root)
+   - up the xylem in the stem
+   - into the xylem in the veins of the leaf
+   - to the mesophyll cells.
+
+76. Describe how you could investigate the pathway of water through a plant.
+   - stand the cut end of a stem (e.g. celery) in water with a coloured dye
+   - e.g. food colouring or eosin; leave for several hours
+   - cut a thin transverse section of the stem (and of a leaf)
+   - look at it with a hand lens or microscope
+   - the stained (coloured) areas are the xylem
+   - this shows that water moves up the stem in the xylem.
+
+77. A celery stalk was left in red dye. Describe where the dye is seen in a cut section.
+   - red spots in a ring near the outside of the stalk
+   - these are the vascular bundles
+   - only the xylem is stained (inner side of each bundle)
+   - the phloem (outer side of each bundle) is not stained
+   - the veins in the leaves also turn red.
+
+78. Predict and explain the effect of removing the leaves on how fast the dye moves up.
+   - the dye moves up more slowly (less far in the same time)
+   - fewer leaves, so less transpiration
+   - less evaporation from mesophyll cells / less water vapour diffuses out
+   - so a weaker transpiration pull on the water in the xylem.
+
+79. Define the term transpiration.
+   Transpiration is the loss of water vapour from leaves:
+   - water evaporates from the surfaces of the mesophyll cells
+   - into the air spaces in the leaf
+   - water vapour then diffuses out of the leaf through the stomata.
+   Avoid: write water VAPOUR. Water evaporates inside the leaf; only the vapour diffuses out through the stomata.
+
+80. Explain how the large internal surface area of the leaf affects transpiration.
+   - mesophyll cells have a large surface area exposed to the air spaces
+   - so a lot of water evaporates from the cell surfaces
+   - air spaces become saturated with water vapour (high concentration)
+   - so a steep concentration gradient to the air outside
+   - water vapour diffuses out through the many stomata
+   - so the rate of transpiration is high.
+
+81. Explain how water moves up the xylem.
+   - water evaporates from mesophyll cells; water vapour diffuses out of the stomata
+   - water is drawn out of the xylem in the leaf to replace it
+   - this creates a transpiration pull on the water in the xylem
+   - water molecules are attracted to each other (cohesion)
+   - so a continuous column of water is pulled up the xylem
+   - from the roots to the leaves: the transpiration stream.
+
+82. State the importance of transpiration to a plant.
+   - moves water up to the leaves (for photosynthesis)
+   - carries mineral ions up in the transpiration stream
+   - keeps cells turgid, which supports the leaves and stem
+   - evaporation of water cools the leaf.
+
+83. Explain the effect of temperature on the rate of transpiration.
+   - higher temperature increases the rate of transpiration
+   - water molecules have more kinetic energy
+   - more evaporation from the surfaces of the mesophyll cells
+   - faster diffusion of water vapour out through the stomata
+   - (warm air holds more water vapour: steeper concentration gradient).
+
+84. Explain the effect of humidity on the rate of transpiration.
+   - higher humidity decreases the rate of transpiration
+   - more water vapour in the air outside the leaf
+   - smaller concentration gradient of water vapour between the air spaces in the leaf and the air outside
+   - so slower diffusion of water vapour out through the stomata.
+   Avoid: high humidity SLOWS transpiration; it does not speed it up.
+
+85. Explain the effect of wind speed on the rate of transpiration.
+   - higher wind speed increases the rate of transpiration
+   - wind blows water vapour away from around the leaf / stomata
+   - keeps the concentration of water vapour outside the leaf low
+   - maintains a steep concentration gradient (diffusion gradient)
+   - so faster diffusion of water vapour out through the stomata.
+
+86. Explain the effect of light intensity on the rate of transpiration.
+   - higher light intensity increases the rate of transpiration
+   - more stomata open / stomata open wider in the light
+   - (stomata open for gas exchange for photosynthesis)
+   - so more water vapour can diffuse out through the stomata
+   - in the dark most stomata close, so transpiration is very slow.
+
+87. Predict and explain the effect of putting a plastic bag over a plant on transpiration.
+   - the rate of transpiration decreases
+   - water vapour builds up inside the bag, so humidity increases
+   - smaller concentration gradient of water vapour
+   - so slower diffusion of water vapour out of the stomata
+   - (also no wind inside the bag to blow water vapour away).
+
+88. Predict and explain the effect of a fan on the rate of water uptake by the shoot.
+   - rate of water uptake increases (bubble moves faster)
+   - fan increases air movement (wind speed)
+   - removes water vapour from around the leaves
+   - keeps a steep concentration gradient of water vapour
+   - faster diffusion out, so more transpiration
+   - so a stronger transpiration pull, more water taken up.
+
+89. Explain why the rate of transpiration is lower at night.
+   - no light, so most stomata close
+   - so less water vapour can diffuse out of the leaf
+   - temperature is lower: less evaporation, slower diffusion
+   - humidity is often higher: smaller concentration gradient.
+
+90. Explain why a plant wilts.
+   - more water is lost by transpiration than is taken up by the roots
+   - cells lose water (by osmosis)
+   - cells become flaccid / lose turgor
+   - cells no longer press against each other to support the plant
+   - so the leaves and stem droop.
+   Avoid: write flaccid / loss of turgor; not 'the cells die' or 'plasmolysed'.
+
+91. Suggest why a plant wilts on a hot, sunny afternoon but recovers at night.
+   - afternoon: high temperature and light, so fast transpiration
+   - water is lost faster than the roots can take it up
+   - cells become flaccid, so the plant wilts
+   - night: stomata close and it is cooler, so little transpiration
+   - water uptake is now faster than loss
+   - cells take in water by osmosis and become turgid again.
+
+92. State what a potometer measures.
+   - the rate of water uptake by a leafy shoot
+   - this is approximately equal to the rate of transpiration
+   - it is not exact: a small amount of the water taken up is used by the plant (e.g. in photosynthesis, to keep cells turgid).
+   Avoid: a potometer measures water UPTAKE, not water loss.
+
+93. Describe how to set up a potometer.
+   - cut the shoot under water (at a slant)
+   - so no air enters the xylem
+   - fit the shoot into the potometer under water
+   - make all joints airtight (e.g. with petroleum jelly / Vaseline)
+   - no air bubbles in the apparatus except the measuring bubble
+   - dry the leaves before starting
+   - leave the shoot for about 5 minutes to adjust before readings.
+
+94. Explain why the shoot must be cut under water.
+   - to stop air entering the xylem vessels
+   - an air bubble would break the column of water in the xylem
+   - cohesion cannot hold the water column together across the gap
+   - so water uptake would stop or be reduced.
+
+95. Explain why the leaves should be dry before using the potometer.
+   - water on the leaves would evaporate instead of water from inside the leaf
+   - wet leaves make the air at the leaf surface humid
+   - smaller concentration gradient of water vapour
+   - so the rate of transpiration would be reduced (results not valid).
+
+96. Describe how to use a potometer to measure the rate of transpiration.
+   - let an air bubble into the capillary tube
+   - start the stopwatch when the bubble passes a mark on the scale
+   - measure the distance the bubble moves in a set time (e.g. 5 min)
+   - rate = distance moved / time taken (e.g. mm per min)
+   - reset the bubble using the reservoir (syringe or tap)
+   - repeat (at least 3 times) and calculate a mean.
+   Avoid: this measures water uptake, which is only about equal to transpiration.
+
+97. Calculate the volume of water taken up by the shoot.
+   - volume = cross-sectional area of tube x distance moved by bubble
+   - area = pi x r^2 (r = radius of the capillary tube)
+   - e.g. r = 0.5 mm, bubble moves 40 mm in 10 min:
+   - volume = 3.14 x 0.5^2 x 40 = 31.4 mm3
+   - rate = 31.4 / 10 = 3.14 mm3 per min
+   - 1 cm3 = 1000 mm3.
+   Avoid: if the diameter is given, halve it to get the radius.
+
+98. State two variables that should be kept constant in this investigation.
+   Any two of (except the variable being changed):
+   - the same shoot (same species, same number / area of leaves)
+   - temperature
+   - light intensity
+   - humidity
+   - wind speed / air movement
+   - time for each reading.
+   Avoid: vague answers like 'same conditions' or 'same amount'.
+
+99. Explain why the readings should be repeated.
+   - to identify anomalous results (which can then be left out)
+   - to calculate a mean
+   - to make the results more reliable.
+
+100. Plan an investigation into the effect of light intensity on the rate of transpiration.
+   - set up a potometer with a leafy shoot (cut under water, airtight)
+   - put a lamp at distances e.g. 10, 20, 30, 40, 50 cm from the shoot
+   - use a heat shield / LED so the temperature stays the same
+   - let the shoot adjust for 5 min at each distance
+   - measure the distance the bubble moves in 5 min
+   - repeat 3 times at each distance and calculate a mean
+   - keep constant: same shoot, temperature, humidity, air movement
+   - rate = distance / time; plot rate against distance from the lamp
+   - (rate of water uptake is used as an estimate of transpiration).
+
+101. Describe how to measure the rate of transpiration by mass loss.
+   - water a potted plant; cover the pot and soil with a plastic bag
+   - weigh the plant on a balance at the start
+   - leave it in set conditions for a set time (e.g. 24 hours)
+   - reweigh it (at regular intervals)
+   - loss in mass = mass of water lost by transpiration
+   - rate = loss in mass / time
+   - use percentage change in mass to compare plants of different mass.
+
+102. Explain why the pot and soil were covered with a plastic bag.
+   - to stop water evaporating from the soil (and the pot)
+   - so all the mass lost is water vapour lost from the leaves
+   - so the mass loss measures transpiration only (valid results).
+
+103. Describe an experiment using Vaseline to find which leaf surface loses most water.
+   - use four similar leaves (same plant, same size)
+   - leaf 1: no Vaseline; leaf 2: Vaseline on the upper surface
+   - leaf 3: Vaseline on the lower surface; leaf 4: on both surfaces
+   - Vaseline is waterproof and blocks the stomata on that surface
+   - weigh each leaf and hang them up in the same conditions
+   - reweigh after a set time (e.g. 24 hours or a few days)
+   - calculate the percentage loss in mass of each leaf.
+
+104. Explain the results of the experiment with leaves coated in Vaseline.
+   Mass lost: no Vaseline > upper coated > lower coated > both coated.
+   - Vaseline blocks the stomata on the surface it covers
+   - leaf with lower surface coated loses much less mass than leaf with upper surface coated
+   - so most water vapour is lost through the lower surface
+   - so there are more stomata on the lower surface
+   - both coated: very little loss (e.g. from the cut leaf stalk).
+
+105. Suggest why most stomata are on the lower surface of a leaf.
+   - the lower surface is shaded, not in direct sunlight
+   - so it is cooler
+   - less evaporation and slower diffusion, so less water vapour is lost
+   - than if the stomata were on the upper surface.
+
+106. Define the term translocation.
+   Translocation is the movement of sucrose and amino acids in the phloem:
+   - from sources (regions where they are released)
+   - to sinks (regions where they are used or stored).
+   Avoid: say sucrose, not glucose; it happens in phloem, not xylem.
+
+107. State what is meant by a source and a sink.
+   - source: part of a plant that releases sucrose or amino acids
+   - e.g. photosynthesising leaves; a storage organ in spring
+   - sink: part of a plant that uses or stores sucrose or amino acids
+   - e.g. roots, growing regions (shoot tips, buds), flowers, fruits, seeds, storage organs in summer.
+
+108. Explain why some parts of a plant can be a source at one time and a sink at another.
+   - e.g. a storage organ such as a potato tuber
+   - summer: leaves photosynthesise; sucrose moves to the tuber
+   - sucrose is converted to starch and stored, so the tuber is a sink
+   - spring: no leaves yet, so no photosynthesis
+   - starch is broken down and sucrose is sent to the new shoots
+   - so the tuber is now a source.
+   Avoid: starch is stored, but it is sucrose that is transported.
+
+109. Explain why substances in the phloem move both up and down the plant.
+   - sinks are both above and below the sources
+   - e.g. from leaves up to buds, flowers and fruits
+   - and from leaves down to roots and storage organs
+   - phloem transports in both directions (xylem only upwards).
+
+110. Suggest why removing a ring of bark from a tree trunk kills the tree.
+   - the phloem is in the bark, so the phloem is removed
+   - sucrose and amino acids cannot be translocated down to the roots
+   - root cells run out of sugar for respiration, so no energy for active transport
+   - roots die, so water and mineral ions are no longer absorbed
+   - (sugars build up above the ring, so the bark there swells)
+   - xylem is deeper, so water still moves up at first.
+
+111. Describe how plants in dry places are adapted to reduce water loss.
+   - thick waxy cuticle: less evaporation from the leaf surface
+   - fewer stomata, few or none on the upper surface
+   - sunken stomata (in pits): trap moist air
+   - rolled leaves: stomata inside, moist air trapped
+   - hairs on the leaf: trap a layer of moist air
+   - small leaves or spines: smaller surface area for water loss
+   - stomata open at night, closed in the heat of the day (e.g. cacti).
+
+112. Explain how sunken stomata and leaf hairs reduce water loss.
+   - they trap a layer of moist (humid) air next to the stomata
+   - the air is still, not blown away by the wind
+   - smaller concentration gradient of water vapour
+   - so slower diffusion of water vapour out of the leaf.
+
+113. Identify the independent and dependent variables in this investigation.
+   - independent variable (IV): the factor the student changes on purpose
+   - dependent variable (DV): the factor the student measures
+   - transpiration: IV light intensity / temperature / wind speed / humidity; DV distance the air bubble moves in a set time
+   - germination: IV temperature; DV number (or %) of seeds germinated after 5 days
+   - celery: IV temperature; DV height the dye reaches in 30 min
+   - leaf surfaces: IV surface greased; DV mass lost
+   - the IV goes in the first column of the table and on the x-axis
+   Avoid: naming equipment instead of the variable - write "temperature", not "water bath".
+
+114. State three variables that should be kept constant in this investigation.
+   Controlled variables = all factors, except the IV, that could affect the DV. Give the variable AND how it is kept the same:
+   - temperature: water bath at e.g. 25 deg C, checked with a thermometer
+   - light intensity: same lamp at a fixed distance (e.g. 20 cm)
+   - volume of water / dye / reagent: same volume (e.g. 10 cm3), syringe or measuring cylinder
+   - concentration of dye / reagent: from the same stock solution
+   - plant: same species, age and size / number of leaves (or same number and size of seeds)
+   - time: same time for each reading (e.g. 5 min), stopwatch
+   - humidity / air movement: same room, no fan, windows closed
+   Avoid: "same amount" or "same conditions" - name the variable and give a value, e.g. "same volume of water, 10 cm3".
+
+115. Suggest how the student could keep the temperature constant.
+   - put the tubes / apparatus in a thermostatically controlled water bath
+   - set at a stated temperature, e.g. 25 deg C
+   - check with a thermometer at intervals; add hot or cold water if it changes
+   - leave tubes in the bath for 5 min before starting so they reach that temperature
+   - with a lamp: put a heat filter (a beaker or tank of water) between lamp and plant, or use an LED lamp
+   - do all trials in the same room at the same time of day
+   Avoid: "keep it at room temperature" alone - room temperature changes.
+
+116. Explain why it is important to keep the other variables constant.
+   - so that only the independent variable affects the dependent variable
+   - any change in the results is then caused by the IV only
+   - this makes it a fair test / the results valid
+   - results can be compared with each other and with other groups
+   - e.g. temperature also affects the rate of transpiration (and enzyme activity); if it changed, you could not tell which factor caused the change
+   Avoid: just "to make it fair" - say what the uncontrolled variable would do to the results.
+
+117. Explain why the student used leaves of the same size from the same plant.
+   - leaves of different size have different surface areas / numbers of stomata
+   - a larger leaf loses more water / takes up more dye, whatever the IV
+   - leaves of a different age or species may have a different number of stomata per mm2 or a thicker cuticle
+   - so size, age and species are controlled variables
+   - only the IV then affects the results; fair test, results comparable
+   Better: if leaves differ, give results per unit area (e.g. mass lost per cm2) or as % change.
+
+118. Suggest a suitable control for this investigation.
+   A control is set up the same as the test but without the factor being tested (or with it made inactive).
+   - germination / respiration: boiled (dead) seeds, rinsed in disinfectant, same conditions
+   - conditions for germination: a tube with water, air and warmth (all conditions present)
+   - food tests: water instead of the food sample, with the same reagent
+   - leaf surfaces: a leaf with no grease on either surface
+   - plastic bag over a potted plant: a pot with soil but no plant, also covered
+   Avoid: calling a controlled variable a "control".
+
+119. Explain why a control was used in this investigation.
+   - to compare with the test results
+   - to show that the result is caused by the factor being investigated (the IV) and not by something else
+   - e.g. boiled seeds do not germinate or respire - shows the living seeds caused the change
+   - e.g. water + Benedict's stays blue - shows the colour change was caused by sugar in the sample, not by the reagent or the heating
+   - makes the conclusion valid
+   Avoid: "to make it a fair test" - that is the job of the controlled variables.
+
+120. Explain why the student repeated the experiment and calculated a mean.
+   - repeating allows anomalous results to be identified (and left out of the mean)
+   - checks that the results are similar each time (repeatable / consistent)
+   - a mean reduces the effect of random errors and of variation between individual plants or seeds
+   - so the results are more reliable
+   - repeat at least 3 times for each value of the IV
+   Avoid: "to make it accurate" - examiners credit repeats with reliability, not accuracy.
+
+121. Explain what is meant by reliable results and accurate results.
+   - reliable (repeatable): similar results are obtained when the investigation is repeated, by you or by others
+   - improve reliability: at least 3 repeats, calculate a mean, larger sample (more seeds / leaves)
+   - accurate: the result is close to the true value
+   - improve accuracy: more precise instrument (syringe or graduated pipette instead of a measuring cylinder, balance to 0.01 g, stopwatch instead of a clock), read the scale at eye level
+   - precise: repeat readings are close together; instrument has small divisions
+   Avoid: mixing them up - repeats improve reliability; better measuring improves accuracy.
+
+122. Identify the anomalous result in Table 1.1 and suggest what to do with it.
+   - anomalous result: one that does not fit the pattern / is very different from the other repeats
+   - identify it with its value and conditions, e.g. "trial 2 at 30 deg C, 12 mm"
+   - leave it out when calculating the mean (and say so)
+   - repeat that reading if there is time
+   - ignore it when drawing the line of best fit (circle it on the graph)
+   Possible reasons: misreading the scale; timing error; air leak or extra bubble in the potometer; temperature changed; a damaged or larger leaf; a dead seed.
+   Avoid: rubbing it out of the table - keep it recorded.
+
+123. Plan an investigation to determine the effect of X on Y.
+   Marks are given for each of these points:
+   - IV: what you change and how, at least 5 values with units (e.g. 10, 20, 30, 40, 50 deg C)
+   - DV: what you measure, with what, and when (e.g. distance in mm, ruler, after 5 min)
+   - at least 3 controlled variables, and how each is kept the same
+   - a control if needed (e.g. boiled seeds)
+   - leave to equilibrate before measuring (e.g. 5 min)
+   - repeat at least 3 times at each value; calculate a mean
+   - safety: a named hazard and its precaution
+   - processing: results table; calculate rate / mean / %; plot DV (y) against IV (x)
+   - a prediction / how results test the hypothesis
+   Avoid: vague values such as "hot and cold" - give a range of numbers.
+
+124. Plan an investigation to determine the effect of light intensity on transpiration.
+   - cut a leafy shoot under water; fit it into a potometer under water; seal joints with petroleum jelly
+   - IV: lamp at 10, 20, 30, 40 and 50 cm from the shoot, measured with a metre rule, in a dark room
+   - heat filter (beaker of water) between lamp and shoot, or an LED lamp, so temperature stays constant
+   - leave 5 min at each distance to acclimatise
+   - DV: distance the air bubble moves along the capillary tube in 5 min (mm), stopwatch
+   - keep constant: same shoot, temperature (thermometer), humidity, no air movement
+   - reset the bubble with the reservoir; 3 repeats per distance; mean
+   - rate = distance / time (mm per min); plot rate against lamp distance
+   - safety: lamp gets hot; keep water away from the mains socket
+   Prediction: rate increases as light intensity increases, i.e. as the lamp is moved closer (more stomata open).
+
+125. Plan an investigation to determine the effect of temperature on transpiration.
+   - set up a potometer with a leafy shoot, cut and assembled under water; seal the joints
+   - IV: put the shoot in a clear box / incubator with a heater; 15, 20, 25, 30 and 35 deg C, checked with a thermometer
+   - leave 10 min at each temperature to equilibrate
+   - DV: distance the air bubble moves in 5 min (mm), stopwatch
+   - keep constant: same shoot; light intensity (same lamp, fixed distance); humidity; air movement
+   - reset the bubble; 3 repeats at each temperature; calculate mean rate (mm per min)
+   - plot mean rate (y) against temperature (x)
+   - safety: keep the heater and electrical leads away from water
+   Prediction: rate increases with temperature (faster evaporation and faster diffusion of water vapour out of the stomata).
+
+126. Plan an investigation to determine the effect of wind speed on transpiration.
+   - set up a potometer (shoot cut and assembled under water, joints sealed, leaves dry)
+   - IV: electric fan at 5 settings (off, 1, 2, 3, 4) or at 100, 80, 60, 40, 20 cm from the shoot; anemometer if available
+   - leave 5 min at each speed to acclimatise
+   - DV: distance the air bubble moves in 5 min (mm), stopwatch
+   - keep constant: same shoot; temperature (fan must not heat the air - check with a thermometer); light intensity; humidity
+   - reset the bubble; 3 repeats at each speed; mean
+   - rate = distance / time; plot rate against wind speed
+   - safety: keep the fan cable and plug away from water
+   Prediction: rate increases with wind speed (water vapour is blown away, so a steeper diffusion gradient).
+
+127. Plan an investigation to determine the effect of humidity on transpiration.
+   - set up a potometer with a leafy shoot (cut and assembled under water, joints sealed)
+   - IV: enclose the shoot in a clear plastic bag; spray 0, 2, 4, 6, 8 sprays of water into the bag (not on the leaves), or put in drying agent (calcium chloride) for low humidity; measure with a hygrometer
+   - leave 10 min at each humidity
+   - DV: distance the air bubble moves in 5 min (mm)
+   - keep constant: same shoot, temperature, light intensity, no air movement
+   - 3 repeats; mean rate (mm per min); plot rate against humidity
+   - safety: calcium chloride is an irritant - gloves and goggles
+   Prediction: rate decreases as humidity increases (smaller diffusion gradient for water vapour).
+
+128. Plan an investigation to determine the effect of temperature on germination.
+   - 20 seeds of the same species (e.g. mung bean), same size, in each Petri dish
+   - on cotton wool with the same volume of water, e.g. 10 cm3
+   - IV: dishes in incubators / fridge at 5, 15, 25, 35 and 45 deg C, checked with a thermometer
+   - keep constant: volume of water (top up equally), all in the dark, lids with air holes (oxygen), same time
+   - DV: count seeds germinated (radicle visible) each day for 5 days; calculate % germination
+   - 3 dishes at each temperature; calculate a mean
+   - plot mean % germination (y) against temperature (x)
+   - safety: wash hands after handling seeds (may be treated with fungicide)
+   Prediction: germination increases up to an optimum (about 25-30 deg C), then falls as enzymes are denatured.
+
+129. Plan an investigation to find out which conditions seeds need to germinate.
+   Set up tubes, each with 10 seeds of the same species:
+   - A: damp cotton wool, air, 25 deg C (all conditions - control)
+   - B: dry cotton wool, air, 25 deg C (no water)
+   - C: seeds under boiled, cooled water with a layer of oil, 25 deg C (no oxygen)
+   - D: damp cotton wool, air, fridge at 4 deg C (no warmth)
+   - keep constant: number and species of seeds, time, light; same volume of water in A and D
+   - leave 5 days; count seeds germinated (radicle visible); calculate %
+   - 3 tubes of each; mean
+   Expected: only A germinates - seeds need water, oxygen and a suitable temperature.
+   Avoid: fridge tube in the dark and others in the light - light becomes a second variable; keep all in the dark.
+
+130. Plan an investigation to compare water loss from the upper and lower leaf surfaces.
+   - 4 leaves of the same species, age and size; seal each cut stalk with petroleum jelly
+   - A: no grease; B: upper surface greased; C: lower surface greased; D: both surfaces greased
+   - grease blocks the stomata on that surface
+   - find the starting mass of each leaf on a balance (0.01 g)
+   - hang all leaves in the same place (same temperature, light, humidity, air movement)
+   - find the mass again every day for 5 days (or after 24 h)
+   - % loss in mass = loss / starting mass x 100 (allows for different leaf sizes)
+   - 3 sets of leaves; mean
+   Expected: A loses most, then B, then C; D least - the lower surface has more stomata.
+   Avoid: comparing mass lost in g without starting masses being equal - use %.
+
+131. Describe how cobalt chloride paper could be used to compare the two leaf surfaces.
+   - dry cobalt chloride paper is blue; it turns pink when it absorbs water
+   - handle it with forceps (toxic); dry it in a warm oven first so it is fully blue
+   - put one square on the upper and one on the lower surface of the same leaf, still on the plant
+   - cover each with clear sticky tape (or hold between glass slides) so air cannot reach it
+   - time how long each square takes to turn completely pink (stopwatch)
+   - repeat on several leaves; calculate mean times
+   - shorter time = faster water loss
+   Expected: the lower surface turns pink first - it has more stomata.
+   Avoid: the colours the wrong way round - blue when dry, pink when wet.
+
+132. Describe how the student could count the number of stomata on a leaf surface.
+   - paint a thin layer of clear nail varnish on a small area of the leaf; let it dry
+   - stick clear tape over it and peel it off (leaf impression)
+   - stick the peel on a microscope slide
+   - view with a light microscope at high power (x400)
+   - count the stomata in one field of view
+   - count 5 different fields of view; calculate a mean
+   - repeat for the other surface of the same leaf, and for other leaves of the same age and size
+   - stomata per mm2 = mean number / area of the field of view (mm2)
+   Avoid: counting a stoma twice - use fields of view that do not overlap; count a stoma on the edge only if more than half of it is in view.
+
+133. Plan an investigation to determine the effect of temperature on dye uptake in celery.
+   - cut 15 celery stalks from the same plant, same length (10 cm) and number of leaves; cut the base under water
+   - stand each in a beaker with the same volume (50 cm3) and concentration of dye (e.g. food colouring)
+   - IV: put the beakers with stalks in incubators (or a clear box with a heater) at 10, 15, 20, 25, 30 deg C, 3 stalks at each; check with a thermometer
+   - leave for the same time, e.g. 30 min
+   - DV: split the stalk lengthways and measure the height the dye reached (mm, ruler), or cut 1 cm slices from the base until no dye is seen
+   - keep constant: light, humidity, air movement, time
+   - rate = distance / time (mm per min); mean of 3
+   - safety: scalpel - cut on a tile, away from fingers
+   Expected: rate increases with temperature (faster evaporation from the leaves, so faster transpiration pull).
+
+134. Explain why the dye is only seen in some areas of the cut celery stalk.
+   - the dye is carried in the xylem vessels
+   - xylem is found only in the vascular bundles
+   - in celery the vascular bundles are separate spots near the outer edge of the stalk
+   - water with dye moves up the xylem, pulled by transpiration from the leaves
+   - phloem and other tissues do not carry the dye, so they stay unstained
+   Avoid: saying the dye travels in the phloem.
+
+135. Plan an investigation to determine the effect of sucrose concentration on pollen tubes.
+   - make sucrose solutions of 0, 5, 10, 15 and 20 % by diluting a stock solution with distilled water
+   - put 1 drop of each solution on a separate cavity slide
+   - dust pollen from the same species of flower onto each drop with a paintbrush
+   - keep slides at the same temperature (e.g. 25 deg C) in a Petri dish with damp paper so drops do not dry out
+   - after the same time (e.g. 30 min) view with a microscope at x100
+   - DV: % of pollen grains with a pollen tube in a field of view, or tube length (eyepiece graticule)
+   - 3 fields of view per slide; repeat; mean
+   Expected: growth increases to an optimum concentration; too concentrated -> water leaves by osmosis.
+
+136. Describe how to test a leaf for starch.
+   - put the leaf in boiling water for 1 min (kills cells, breaks membranes, stops enzymes)
+   - turn off the Bunsen burner
+   - put the leaf in a tube of ethanol and stand the tube in the hot water bath for about 5 min (removes chlorophyll, so colours can be seen)
+   - dip the leaf in hot water (softens the brittle leaf)
+   - spread it on a white tile; add iodine solution
+   - starch present: blue-black; no starch: stays orange-brown
+   - safety: ethanol is flammable - no naked flame; eye protection
+   Avoid: "blue" or "black" alone - write blue-black; and heating ethanol over a flame.
+
+137. Explain why the ethanol is heated in a water bath and not directly over a flame.
+   - ethanol is (highly) flammable
+   - a naked flame could set the ethanol or its vapour alight
+   - so the Bunsen burner is turned off before ethanol is used
+   - ethanol boils at about 78 deg C, so hot water (about 80-100 deg C) heats it enough
+   - a water bath heats gently and evenly
+   Avoid: "explosive" or "poisonous" as the main reason - the key word is flammable.
+
+138. Describe how the potometer should be set up.
+   - cut the leafy shoot under water, with a slanting cut
+   - fit the shoot into the potometer under water (in a sink or bowl)
+   - no air bubbles in the apparatus except the one used for measuring
+   - seal all joints with petroleum jelly so they are airtight / watertight
+   - dry the leaves gently with a paper towel
+   - let one air bubble in by lifting the end of the capillary tube out of the water briefly
+   - leave 5 min to equilibrate, then time how far the bubble moves along the scale
+   - push the bubble back to the start with the reservoir / syringe between readings
+
+139. Explain why the shoot is cut under water.
+   - to stop air entering the xylem vessels
+   - an air bubble (air lock) breaks the continuous column of water in the xylem
+   - water could not then be pulled up by transpiration / uptake would slow or stop
+   - readings would be too low / unreliable
+   - (a slanting cut gives a larger surface area for water uptake)
+
+140. Explain why a potometer does not measure the exact rate of transpiration.
+   - a potometer measures water uptake by the shoot
+   - not all the water taken up is lost by transpiration
+   - some is used in photosynthesis
+   - some is used to keep cells turgid / for growth
+   - water may leak from joints that are not sealed
+   - so water uptake is only an estimate of the rate of transpiration
+   Avoid: writing that the potometer measures water loss directly.
+
+141. Explain why the student left the shoot for 5 minutes before taking readings.
+   - to let the shoot acclimatise / adjust to the new conditions (e.g. new light intensity)
+   - stomata take time to open or close
+   - the rate of water uptake becomes steady before measuring
+   - the apparatus reaches the new temperature
+   - so readings show the effect of the new value of the IV only; more reliable
+
+142. Calculate the rate of water uptake by the shoot.
+   - rate = distance moved by the bubble / time taken
+   Example: bubble moves 45 mm in 5 min.
+   - rate = 45 / 5 = 9 mm per min
+   - time in seconds: 45 mm in 300 s = 0.15 mm per s
+   - volume = 3.14 x r x r x distance; tube radius 0.5 mm: 3.14 x 0.5 x 0.5 x 45 = 35.3 mm3
+   - volume rate = 35.3 / 5 = 7.1 mm3 per min (1 cm3 = 1000 mm3)
+   - always give the units
+   Avoid: dividing time by distance, or leaving out units.
+
+143. State the conditions needed for seeds to germinate.
+   - water: activates enzymes; seed swells and the testa splits; enzymes break down stored starch to sugar, dissolved and carried to the embryo
+   - oxygen: for aerobic respiration, to release energy for growth
+   - a suitable (warm) temperature: for enzyme activity (optimum about 25-30 deg C for many seeds)
+   - light is not needed by most seeds
+   Avoid: "sunlight" or "soil", and "heat" - say a suitable or warm temperature.
+
+144. Explain why boiled seeds were used as a control.
+   - boiling kills the seeds / denatures their enzymes
+   - dead seeds cannot germinate or respire
+   - set up exactly like the test, so it shows any change (e.g. temperature rise, oxygen use) is caused by the living seeds
+   - and not by other factors, e.g. microorganisms or the apparatus
+   - boiled seeds are rinsed in disinfectant to kill microorganisms, which would also respire
+   - allows a valid comparison
+
+145. Explain why the water was boiled and cooled and covered with a layer of oil.
+   - boiling removes dissolved oxygen from the water
+   - it is cooled so the heat does not kill the seeds
+   - the layer of oil stops oxygen from the air dissolving back into the water
+   - so the seeds have water but no oxygen
+   - shows whether oxygen is needed for germination (aerobic respiration)
+
+146. Calculate the percentage of seeds that germinated.
+   - % = number of seeds germinated / total number of seeds x 100
+   Example: 17 out of 20 seeds germinated.
+   - 17 / 20 x 100 = 85 %
+   Example: 7 out of 30.
+   - 7 / 30 x 100 = 23.3 % (1 decimal place, or as the question asks)
+   - a seed has germinated when the radicle has come out through the testa
+   Avoid: dividing by the number that did not germinate.
+
+147. Suggest why the student used 20 seeds in each dish rather than one seed.
+   - seeds vary; some may be dead, dormant or damaged
+   - one seed would not be representative
+   - a larger sample reduces the effect of individual variation / odd seeds
+   - allows a % germination to be calculated
+   - so the results are more reliable
+   Improvement: use more seeds (e.g. 50) or more dishes for each value.
+
+148. Make a large drawing of the specimen.
+   - large: use at least half of the space provided
+   - sharp pencil (HB)
+   - clear, continuous single lines - no sketchy or broken lines
+   - no shading or colouring
+   - correct shape and proportions, as in the specimen
+   - draw only what you see; include the detail asked for (e.g. veins, outline of petals)
+   Labels:
+   - label lines drawn with a ruler, touching the structure
+   - label lines must not cross; no arrowheads
+   - labels written horizontally, outside the drawing
+   - add a title and the magnification if asked
+   Avoid: a tiny drawing, shading, or arrowheads on label lines.
+
+149. Calculate the magnification of your drawing.
+   - magnification = image size / actual size (both in the same units)
+   - measure the line on your drawing with a ruler, in mm
+   Example: drawing of a seed 64 mm long; actual seed 16 mm.
+   - 64 / 16 = x 4
+   Example: drawing 85 mm; actual 2.5 cm = 25 mm.
+   - 85 / 25 = x 3.4
+   - show working; convert units first (1 cm = 10 mm; 1 mm = 1000 um)
+   Avoid: giving magnification a unit (it has none), or dividing actual by image.
+
+150. Calculate the actual length of the specimen.
+   - actual size = image size / magnification
+   Example: image 45 mm long, magnification x 500.
+   - 45 / 500 = 0.09 mm
+   - in micrometres: 0.09 x 1000 = 90 um
+   Example: line on photograph 30 mm, magnification x 6.
+   - 30 / 6 = 5 mm
+   - units: 1 cm = 10 mm, 1 mm = 1000 um; mm -> um multiply by 1000; um -> mm divide by 1000
+   Avoid: multiplying by the magnification, or not giving the unit asked for.
+
+151. Measure the length of line AB on Fig. 1.1.
+   - use a ruler marked in mm
+   - put the 0 mark exactly at one end of the line (not the end of the ruler)
+   - read the other end, looking straight down at the scale
+   - record to the nearest mm, with the unit (e.g. 56 mm)
+   - if asked, draw the line yourself first (e.g. across the widest part)
+   Avoid: measuring from the edge of the ruler, or mixing cm and mm in the calculation.
+
+152. Calculate the mean of the results. Show your working.
+   - mean = sum of the values / number of values
+   Example: 12, 14, 13 mm.
+   - (12 + 14 + 13) / 3 = 39 / 3 = 13 mm
+   Example: 2.4, 2.7, 2.5 g.
+   - 7.6 / 3 = 2.533 -> 2.5 g (same number of decimal places as the data)
+   Example with an anomaly: 15, 16, 31, 14 mm - leave out 31.
+   - (15 + 16 + 14) / 3 = 15 mm
+   Avoid: including the anomalous result, or giving 2.5333 g (too many decimal places).
+
+153. Calculate the percentage change in mass.
+   - % change = (final - initial) / initial x 100
+   Example: leaf 2.50 g at start, 2.15 g after 24 h.
+   - (2.15 - 2.50) / 2.50 x 100 = -0.35 / 2.50 x 100 = -14.0 %
+   - the minus sign shows a decrease (14.0 % loss in mass)
+   Example: 4.0 g -> 4.6 g: 0.6 / 4.0 x 100 = +15 %
+   - always divide by the starting (original) value
+   Why %: samples start with different masses, so % change allows a fair comparison.
+   Avoid: dividing by the final mass, or a decrease with no minus sign or the word "decrease".
+
+154. Use the squared paper to estimate the area of the leaf.
+   - draw round the leaf on squared paper (e.g. 1 cm squares)
+   - count all the whole squares inside the outline
+   - count squares half or more covered as whole squares; ignore squares less than half covered
+   - area = number of squares x area of one square
+   Example: 38 whole + 12 half or more = 50 squares of 1 cm2 = 50 cm2
+   - with 1 mm squares: number x 1 mm2 (100 mm2 = 1 cm2)
+   Why: to compare leaves of different sizes, e.g. water lost per cm2.
+
+155. Prepare a table to record your results.
+   - rule lines around and between all columns and rows
+   - independent variable in the first (left) column, values in order
+   - columns for each repeat (trial 1, 2, 3) and the mean
+   - clear headings with units in the heading, e.g. "temperature / deg C", "distance moved / mm"
+   - no units in the cells - numbers only
+   - same number of decimal places for every value in a column
+   Avoid: units in every cell, or mixing 2 and 2.0 in one column.
+
+156. Plot a graph of the data in Table 1.1.
+   - IV on the x-axis, DV on the y-axis
+   - label both axes with quantity and unit, e.g. "temperature / deg C"
+   - even scale (e.g. 1, 2, 5 or 10 per 2 cm square) using more than half the grid on each axis
+   - plot points accurately (within half a small square) as small crosses or dots in circles
+   - join points with ruled straight lines point to point, or a smooth line of best fit - do what the question asks
+   - do not extend the line beyond the first and last points (no extrapolation) unless asked
+   Avoid: awkward scales (e.g. 3 per square), large blobs, or joining the line to the origin when (0, 0) is not a result.
+
+157. Construct a bar chart to show the results in Table 1.1.
+   - use a bar chart when the IV is in categories (e.g. leaf surface, species, type of food)
+   - categories on the x-axis; DV on the y-axis, labelled with unit
+   - even y-axis scale from 0, using more than half the grid
+   - bars of equal width, drawn with a ruler
+   - equal gaps between bars (bars do not touch)
+   - label each bar with its category
+   - bar heights plotted accurately (within half a small square)
+   Avoid: joining the tops of the bars with a line, or bars of different widths.
+
+158. Use your graph to estimate the rate of water uptake at 25 deg C.
+   - find 25 deg C on the x-axis
+   - draw a ruled vertical line up to your plotted line
+   - draw a ruled horizontal line across to the y-axis
+   - read the value from the scale and give the unit (e.g. 6.4 mm per min)
+   - leave the lines on the graph to show working
+   - read to the nearest half small square
+   Avoid: reading from the table instead of your line, or extending the line beyond the data unless asked.
+
+159. Describe the trend shown by the results.
+   - state the overall trend: as the IV increases, the DV increases / decreases
+   - describe each part, e.g. increases from 10 to 30 deg C, then decreases from 30 to 50 deg C
+   - give the point of change: peak 8.5 mm per min at 30 deg C, or "levels off at 12 mm"
+   - quote data with units (at least 2 pairs of values)
+   - use comparative words: faster, steeper, highest
+   Example: "Germination rose from 10 % at 5 deg C to 90 % at 25 deg C, then fell to 0 % at 45 deg C."
+   Avoid: explaining when only asked to describe, or "it goes up" with no data.
+
+160. State a conclusion for this investigation.
+   - state the relationship between IV and DV, e.g. "the higher the light intensity, the faster the rate of transpiration"
+   - say whether the results support the hypothesis ("this supports the hypothesis that ...")
+   - quote data as evidence, with units
+   - conclude only for the range tested (e.g. between 10 and 50 cm)
+   - hypothesis = a testable statement of how the IV affects the DV, with a reason, e.g. "the lower surface loses more water because it has more stomata"
+   Avoid: "this proves" - say the results support / do not support.
+
+161. Identify two sources of error in this investigation.
+   Potometer:
+   - air leaks / extra air bubbles in the apparatus or the xylem
+   - hard to read the exact position of the bubble / meniscus (parallax)
+   - temperature, light or air movement in the room changed
+   - timing errors when starting / stopping the stopwatch
+   - only one shoot used
+   General:
+   - too few repeats or too small a sample (e.g. 5 seeds)
+   - colour change judged by eye (subjective)
+   - heat from the lamp changed the temperature
+   - not left long enough to equilibrate
+   Avoid: "human error" or "mistakes" - say exactly what went wrong.
+
+162. Suggest improvements to this investigation.
+   Give the improvement AND why it works:
+   - 3 repeats and a mean -> anomalies found, more reliable
+   - water bath / heat filter -> temperature kept constant
+   - assemble potometer under water, grease joints -> no air bubbles or leaks
+   - read the bubble at eye level -> no parallax error
+   - stopwatch -> more accurate timing
+   - syringe or graduated pipette for volumes -> more accurate
+   - more seeds / leaves of one size -> bigger sample, less variation
+   - colorimeter or colour chart -> colour judged objectively
+   - more values / smaller intervals of the IV -> optimum found more precisely
+   Avoid: "be more careful" or "use better equipment" without naming it.
+
+163. Suggest how the student could make the results more reliable.
+   - repeat at least 3 times at each value of the IV
+   - calculate a mean, leaving out anomalous results
+   - use a larger sample (e.g. 20 seeds per dish, 5 leaves)
+   - control the other variables more closely (water bath, fixed lamp distance)
+   - compare with results of other students / groups
+   - check that repeat readings are close together
+
+164. Suggest how the student could make the results more accurate.
+   - more precise instrument: syringe or graduated pipette instead of a measuring cylinder; balance to 0.01 g; digital thermometer
+   - read scales at eye level (no parallax); read the bottom of the meniscus
+   - stopwatch instead of a wall clock
+   - colorimeter instead of judging colour by eye
+   - start the bubble at 0 / zero (tare) the balance before use
+   - measure over a longer distance or time, so the % error is smaller
+   - smaller intervals of the IV near the peak to find the optimum
+
+165. Suggest how the student could judge the colour change more accurately.
+   Problem: judging colour by eye is subjective; people see colours differently; the change is gradual, so no clear end point.
+   - use a colorimeter - gives a number (absorbance / transmission)
+   - compare with a colour chart or standards of known concentration (e.g. Benedict's with 0, 0.2, 0.4, 0.6, 0.8 % glucose)
+   - white tile / white background behind the tubes
+   - same lighting for all tubes
+   - the same person judges all the results
+   - time until the colour change is complete (e.g. DCPIP colourless)
+
+166. Identify one hazard in this investigation and suggest a precaution.
+   Name the hazard AND the precaution:
+   - ethanol is flammable -> no naked flames; heat in a water bath
+   - hot water / Bunsen burner -> heat-proof mat, tongs, let it cool
+   - iodine solution is an irritant and stains -> goggles, wash off skin
+   - biuret contains sodium hydroxide (corrosive) -> goggles, gloves
+   - scalpel is sharp -> cut away from the body, on a tile
+   - cobalt chloride is toxic -> forceps, wash hands
+   - hot lamp / electricity near water -> keep apart, do not touch the bulb
+   - glass capillary tube can break -> do not force it into the tubing; sweep up broken glass with a brush, not fingers
+   Avoid: "be careful" alone, or "wear a lab coat" with no reason.
+
+167. Describe how to test a food for reducing sugar.
+   - crush the food with water to make a solution; put 2 cm3 in a test tube
+   - add an equal volume (2 cm3) of Benedict's solution
+   - heat in a water bath at about 80 deg C (or boiling) for 5 min
+   - positive: blue -> green -> yellow -> orange -> brick-red precipitate
+   - green = a little sugar; brick-red = a lot (semi-quantitative)
+   - negative: stays blue
+   - control: water + Benedict's stays blue
+   - safety: goggles; heat in a water bath, not directly in the flame
+   Avoid: forgetting to heat, or giving only the final colour - say "from blue to ...".
+
+168. Describe how to test a food for starch.
+   - put a small amount of the food (solid or solution) on a white tile or in a test tube
+   - add a few drops of iodine solution
+   - positive: orange-brown -> blue-black
+   - negative: stays orange-brown
+   - no heating needed
+   - safety: iodine is an irritant and stains - goggles, wipe up spills
+   Avoid: "blue" or "black" alone - write blue-black.
+
+169. Describe how to test a food for protein.
+   - make a solution of the food in water; put 2 cm3 in a test tube
+   - add an equal volume of biuret solution (or dilute sodium hydroxide, then a few drops of dilute copper sulfate)
+   - shake gently; do not heat
+   - positive: blue -> purple / violet
+   - negative: stays blue
+   - safety: biuret contains sodium hydroxide (corrosive) - wear goggles
+   Avoid: heating (that is Benedict's), or writing "pink" - write purple or violet.
+
+170. Describe how to test a food for fats.
+   - crush the food and shake it with 2 cm3 of ethanol (fat dissolves)
+   - pour the ethanol into a clean tube with 2 cm3 of water
+   - shake
+   - positive: a cloudy white emulsion forms
+   - negative: stays clear (no cloudiness)
+   - safety: ethanol is flammable - no naked flames
+   Avoid: heating the ethanol, or saying "white" without "cloudy" or "emulsion".
+
+171. Describe how to test a food for vitamin C.
+   - put 1 cm3 of DCPIP solution (blue) in a test tube
+   - add the food solution / fruit juice drop by drop from a pipette, shaking after each drop
+   - positive: blue -> colourless (DCPIP is decolourised)
+   - negative: stays blue
+   - more vitamin C = fewer drops needed to decolourise
+   - to compare juices: count drops (or volume) needed; same volume of DCPIP each time
+   Avoid: adding DCPIP to the juice (add juice to DCPIP), or "clear" instead of "colourless".
+
+172. Suggest how the student could estimate the concentration of sugar in each sample.
+   - make standards: Benedict's test on known glucose solutions, e.g. 0, 0.25, 0.5, 1.0, 2.0 %
+   - same volume of sample and of Benedict's, same temperature and heating time for all
+   - compare the colour of each unknown with the standards -> estimate its concentration
+   - or measure with a colorimeter; or filter, dry and weigh the precipitate
+   - or time how long each takes to change colour (shorter = more sugar)
+   - DCPIP: volume of juice needed to decolourise 1 cm3 DCPIP, compared with a standard vitamin C solution
+   - results can be shown on a scale, e.g. - / + / ++ / +++

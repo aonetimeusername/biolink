@@ -1,0 +1,1958 @@
+[
+  [
+    "Describe",
+    "Describe ",
+    "describe command",
+    0
+  ],
+  [
+    "Explain",
+    "Explain ",
+    "explain command reason why",
+    0
+  ],
+  [
+    "Suggest",
+    "Suggest ",
+    "suggest command",
+    0
+  ],
+  [
+    "State",
+    "State ",
+    "state command",
+    0
+  ],
+  [
+    "Identify",
+    "Identify ",
+    "identify command name",
+    0
+  ],
+  [
+    "Calculate",
+    "Calculate ",
+    "calculate command work out",
+    0
+  ],
+  [
+    "Compare",
+    "Compare ",
+    "compare command difference similarity",
+    0
+  ],
+  [
+    "Predict",
+    "Predict ",
+    "predict command expected result",
+    0
+  ],
+  [
+    "A student investigated the effect of ...",
+    "A student investigated the effect of  on ",
+    "student investigated effect of",
+    4
+  ],
+  [
+    "A student investigated ...",
+    "A student investigated ",
+    "student investigated",
+    0
+  ],
+  [
+    "Some students investigated ...",
+    "Some students investigated ",
+    "students investigated group class",
+    0
+  ],
+  [
+    "A student carried out an investigation into ...",
+    "A student carried out an investigation into ",
+    "carried out investigation into",
+    0
+  ],
+  [
+    "The student set up the apparatus shown in Fig. ...",
+    "The student set up the apparatus shown in Fig. ",
+    "apparatus set up figure",
+    0
+  ],
+  [
+    "Plan an investigation to determine the effect of ...",
+    "Plan an investigation to determine the effect of  on ",
+    "plan investigation determine effect",
+    4
+  ],
+  [
+    "Plan an investigation to find out ...",
+    "Plan an investigation to find out ",
+    "plan investigation find out",
+    0
+  ],
+  [
+    "Plan an investigation to compare ...",
+    "Plan an investigation to compare ",
+    "plan investigation compare",
+    0
+  ],
+  [
+    "Describe how you would ...",
+    "Describe how you would ",
+    "describe how method you",
+    0
+  ],
+  [
+    "Describe how the student could ...",
+    "Describe how the student could ",
+    "describe how student method",
+    0
+  ],
+  [
+    "Explain why the student ...",
+    "Explain why the student ",
+    "explain why student",
+    0
+  ],
+  [
+    "Suggest why ...",
+    "Suggest why ",
+    "suggest why reason",
+    0
+  ],
+  [
+    "Suggest how the student could ...",
+    "Suggest how the student could ",
+    "suggest how student",
+    0
+  ],
+  [
+    "Suggest the purpose of ...",
+    "Suggest the purpose of ",
+    "purpose suggest reason",
+    0
+  ],
+  [
+    "Explain your answer.",
+    "Explain your answer. ",
+    "explain answer",
+    0
+  ],
+  [
+    "Use the data in the table to support your answer.",
+    "Use the data in the table to support your answer. ",
+    "data table support evidence",
+    0
+  ],
+  [
+    "Identify the independent variable in this investigation.",
+    "Identify the independent variable in this investigation. ",
+    "independent variable iv",
+    0
+  ],
+  [
+    "Identify the dependent variable in this investigation.",
+    "Identify the dependent variable in this investigation. ",
+    "dependent variable dv",
+    0
+  ],
+  [
+    "State two variables that should be kept constant.",
+    "State two variables that should be kept constant. ",
+    "controlled variables two constant same",
+    0
+  ],
+  [
+    "State three variables that should be kept constant.",
+    "State three variables that should be kept constant. ",
+    "controlled variables three constant same",
+    0
+  ],
+  [
+    "Suggest how the student could keep the temperature constant.",
+    "Suggest how the student could keep the temperature constant. ",
+    "temperature constant water bath",
+    0
+  ],
+  [
+    "Explain why it is important to keep the temperature constant.",
+    "Explain why it is important to keep the temperature constant. ",
+    "temperature constant why important",
+    0
+  ],
+  [
+    "Suggest a suitable control for this investigation.",
+    "Suggest a suitable control for this investigation. ",
+    "control suitable experiment",
+    0
+  ],
+  [
+    "Explain why a control was used.",
+    "Explain why a control was used. ",
+    "control why used",
+    0
+  ],
+  [
+    "Explain why the student repeated the investigation.",
+    "Explain why the student repeated the investigation. ",
+    "repeat repeats reliable why",
+    0
+  ],
+  [
+    "Suggest how the student could make the results more reliable.",
+    "Suggest how the student could make the results more reliable. ",
+    "reliable reliability improve",
+    0
+  ],
+  [
+    "Suggest how the student could make the results more accurate.",
+    "Suggest how the student could make the results more accurate. ",
+    "accurate accuracy improve",
+    0
+  ],
+  [
+    "Identify the anomalous result.",
+    "Identify the anomalous result. ",
+    "anomalous anomaly identify",
+    0
+  ],
+  [
+    "Suggest a reason for the anomalous result.",
+    "Suggest a reason for the anomalous result. ",
+    "anomalous reason suggest",
+    0
+  ],
+  [
+    "State a hypothesis that the student could test.",
+    "State a hypothesis that the student could test. ",
+    "hypothesis state test",
+    0
+  ],
+  [
+    "State a conclusion for these results.",
+    "State a conclusion for these results. ",
+    "conclusion state results",
+    0
+  ],
+  [
+    "Describe the trend shown in the graph.",
+    "Describe the trend shown in the graph. ",
+    "trend graph describe pattern",
+    0
+  ],
+  [
+    "Describe the results shown in the table.",
+    "Describe the results shown in the table. ",
+    "results table describe",
+    0
+  ],
+  [
+    "Identify one source of error in this investigation.",
+    "Identify one source of error in this investigation. ",
+    "source of error one limitation",
+    0
+  ],
+  [
+    "Identify two sources of error in this investigation.",
+    "Identify two sources of error in this investigation. ",
+    "sources of error two limitations",
+    0
+  ],
+  [
+    "Suggest one improvement to this investigation.",
+    "Suggest one improvement to this investigation. ",
+    "improvement improve one",
+    0
+  ],
+  [
+    "Suggest two improvements to the method.",
+    "Suggest two improvements to the method. ",
+    "improvements two method improve",
+    0
+  ],
+  [
+    "Identify one hazard and suggest a precaution.",
+    "Identify one hazard and suggest a precaution. ",
+    "hazard safety precaution risk",
+    0
+  ],
+  [
+    "Prepare a table to record your results.",
+    "Prepare a table to record your results. ",
+    "table prepare record results",
+    0
+  ],
+  [
+    "Record your results in Table ...",
+    "Record your results in Table .",
+    "record table results",
+    1
+  ],
+  [
+    "Complete Table ...",
+    "Complete Table .",
+    "complete table",
+    1
+  ],
+  [
+    "Plot a graph of the data in Table ...",
+    "Plot a graph of the data in Table .",
+    "plot graph data table",
+    1
+  ],
+  [
+    "Construct a bar chart to show ...",
+    "Construct a bar chart to show ",
+    "bar chart construct",
+    0
+  ],
+  [
+    "Draw a line of best fit.",
+    "Draw a line of best fit. ",
+    "line of best fit draw",
+    0
+  ],
+  [
+    "Join the points with ruled straight lines.",
+    "Join the points with ruled straight lines. ",
+    "join points ruled lines straight",
+    0
+  ],
+  [
+    "Use your graph to estimate ...",
+    "Use your graph to estimate ",
+    "graph estimate read off",
+    0
+  ],
+  [
+    "Show on the graph how you obtained your answer.",
+    "Show on the graph how you obtained your answer. ",
+    "graph show working lines read",
+    0
+  ],
+  [
+    "Calculate the mean ...",
+    "Calculate the mean ",
+    "mean average calculate",
+    0
+  ],
+  [
+    "Calculate the rate of ...",
+    "Calculate the rate of ",
+    "rate calculate",
+    0
+  ],
+  [
+    "Calculate the percentage change in ...",
+    "Calculate the percentage change in ",
+    "percentage change calculate",
+    0
+  ],
+  [
+    "Calculate the percentage of seeds that germinated.",
+    "Calculate the percentage of seeds that germinated. ",
+    "percentage germination seeds germinated",
+    0
+  ],
+  [
+    "Calculate the magnification of your drawing.",
+    "Calculate the magnification of your drawing. ",
+    "magnification drawing calculate",
+    0
+  ],
+  [
+    "Calculate the actual length of ...",
+    "Calculate the actual length of ",
+    "actual length size calculate",
+    0
+  ],
+  [
+    "Measure the length of line ...",
+    "Measure the length of line ",
+    "measure line length ruler",
+    0
+  ],
+  [
+    "Estimate the area of the leaf.",
+    "Estimate the area of the leaf. ",
+    "leaf area estimate squared paper",
+    0
+  ],
+  [
+    "Show your working.",
+    "Show your working. ",
+    "working show calculation",
+    0
+  ],
+  [
+    "Give your answer to one decimal place.",
+    "Give your answer to one decimal place. ",
+    "decimal place one 1 dp round",
+    0
+  ],
+  [
+    "Give your answer to the nearest whole number.",
+    "Give your answer to the nearest whole number. ",
+    "whole number nearest round",
+    0
+  ],
+  [
+    "Give your answer to two significant figures.",
+    "Give your answer to two significant figures. ",
+    "significant figures two sf round",
+    0
+  ],
+  [
+    "Make a large drawing of ...",
+    "Make a large drawing of .",
+    "drawing large draw",
+    1
+  ],
+  [
+    "Label ... on your drawing.",
+    "Label  on your drawing.",
+    "label drawing",
+    17
+  ],
+  [
+    "Describe how you would test a sample for ...",
+    "Describe how you would test a sample for .",
+    "food test describe test for",
+    1
+  ],
+  [
+    "Benedict's solution",
+    "Benedict's solution ",
+    "benedicts reducing sugar reagent",
+    0
+  ],
+  [
+    "iodine solution",
+    "iodine solution ",
+    "iodine starch reagent",
+    0
+  ],
+  [
+    "biuret solution",
+    "biuret solution ",
+    "biuret protein reagent",
+    0
+  ],
+  [
+    "DCPIP solution",
+    "DCPIP solution ",
+    "dcpip vitamin c reagent",
+    0
+  ],
+  [
+    "ethanol emulsion test",
+    "ethanol emulsion test ",
+    "ethanol fat emulsion lipid",
+    0
+  ],
+  [
+    "brick-red precipitate",
+    "brick-red precipitate ",
+    "brick red precipitate benedicts",
+    0
+  ],
+  [
+    "blue-black",
+    "blue-black ",
+    "blue black starch colour",
+    0
+  ],
+  [
+    "Which statement is correct?",
+    "Which statement is correct? ",
+    "mcq statement correct",
+    0
+  ],
+  [
+    "Which statements are correct?",
+    "Which statements are correct? ",
+    "mcq statements correct plural",
+    0
+  ],
+  [
+    "Which row is correct?",
+    "Which row is correct? ",
+    "mcq row correct table",
+    0
+  ],
+  [
+    "Which row shows ...",
+    "Which row shows ",
+    "mcq row shows",
+    0
+  ],
+  [
+    "Which of the following ...",
+    "Which of the following ",
+    "mcq which of the following",
+    0
+  ],
+  [
+    "What is the magnification of ...",
+    "What is the magnification of ",
+    "mcq magnification what",
+    0
+  ],
+  [
+    "What happens to ...",
+    "What happens to ",
+    "what happens",
+    0
+  ],
+  [
+    "The diagram shows ...",
+    "The diagram shows ",
+    "diagram shows",
+    0
+  ],
+  [
+    "The graph shows ...",
+    "The graph shows ",
+    "graph shows",
+    0
+  ],
+  [
+    "The table shows ...",
+    "The table shows ",
+    "table shows",
+    0
+  ],
+  [
+    "The results are shown in the table.",
+    "The results are shown in Table .",
+    "results shown table",
+    1
+  ],
+  [
+    "The photograph shows ...",
+    "The photograph shows ",
+    "photograph photo shows",
+    0
+  ],
+  [
+    "A)",
+    " A) ",
+    "option a mcq",
+    0
+  ],
+  [
+    "B)",
+    " B) ",
+    "option b mcq",
+    0
+  ],
+  [
+    "C)",
+    " C) ",
+    "option c mcq",
+    0
+  ],
+  [
+    "D)",
+    " D) ",
+    "option d mcq",
+    0
+  ],
+  [
+    "(1 mark)",
+    " (1 mark)",
+    "mark 1 one marks",
+    0
+  ],
+  [
+    "(2 marks)",
+    " (2 marks)",
+    "marks 2 two",
+    0
+  ],
+  [
+    "(3 marks)",
+    " (3 marks)",
+    "marks 3 three",
+    0
+  ],
+  [
+    "(4 marks)",
+    " (4 marks)",
+    "marks 4 four",
+    0
+  ],
+  [
+    "(6 marks)",
+    " (6 marks)",
+    "marks 6 six plan",
+    0
+  ],
+  [
+    "(n marks)",
+    " ( marks)",
+    "marks number cursor",
+    7
+  ],
+  [
+    "[n]",
+    " []",
+    "marks bracket number cambridge",
+    1
+  ],
+  [
+    "um",
+    " um",
+    "micrometre micrometer micron unit",
+    0
+  ],
+  [
+    "cm3",
+    " cm3",
+    "cubic centimetres volume unit",
+    0
+  ],
+  [
+    "mm3",
+    " mm3",
+    "cubic millimetres volume unit",
+    0
+  ],
+  [
+    "mm per min",
+    " mm per min",
+    "rate unit distance time",
+    0
+  ],
+  [
+    "->",
+    " -> ",
+    "arrow changes to becomes",
+    0
+  ],
+  [
+    "x (times)",
+    " x ",
+    "times multiply magnification",
+    0
+  ],
+  [
+    "potometer",
+    "potometer ",
+    "potometer transpiration apparatus",
+    0
+  ],
+  [
+    "capillary tube",
+    "capillary tube ",
+    "capillary tube potometer",
+    0
+  ],
+  [
+    "air bubble",
+    "air bubble ",
+    "air bubble potometer",
+    0
+  ],
+  [
+    "petroleum jelly",
+    "petroleum jelly ",
+    "petroleum jelly vaseline grease",
+    0
+  ],
+  [
+    "cobalt chloride paper",
+    "cobalt chloride paper ",
+    "cobalt chloride paper",
+    0
+  ],
+  [
+    "rate of transpiration",
+    "rate of transpiration ",
+    "rate transpiration",
+    0
+  ],
+  [
+    "rate of water uptake",
+    "rate of water uptake ",
+    "rate water uptake",
+    0
+  ],
+  [
+    "celery stalk",
+    "celery stalk ",
+    "celery stalk",
+    0
+  ],
+  [
+    "light intensity",
+    "light intensity ",
+    "light intensity",
+    0
+  ],
+  [
+    "wind speed",
+    "wind speed ",
+    "wind speed air movement",
+    0
+  ],
+  [
+    "water bath",
+    "water bath ",
+    "water bath",
+    0
+  ],
+  [
+    "measuring cylinder",
+    "measuring cylinder ",
+    "measuring cylinder volume",
+    0
+  ],
+  [
+    "boiled seeds",
+    "boiled seeds ",
+    "boiled seeds control",
+    0
+  ],
+  [
+    "independent variable",
+    "independent variable ",
+    "independent variable iv",
+    0
+  ],
+  [
+    "dependent variable",
+    "dependent variable ",
+    "dependent variable dv",
+    0
+  ],
+  [
+    "controlled variables",
+    "controlled variables ",
+    "controlled variables",
+    0
+  ],
+  [
+    "Define the term asexual reproduction",
+    "Define the term asexual reproduction ",
+    "asexual define definition meaning",
+    0
+  ],
+  [
+    "Define the term sexual reproduction",
+    "Define the term sexual reproduction ",
+    "sexual define definition meaning",
+    0
+  ],
+  [
+    "Define the term fertilisation",
+    "Define the term fertilisation ",
+    "fertilisation fertilization define definition",
+    0
+  ],
+  [
+    "Define the term pollination",
+    "Define the term pollination ",
+    "pollination define definition",
+    0
+  ],
+  [
+    "Define the term self-pollination",
+    "Define the term self-pollination ",
+    "self pollination define definition",
+    0
+  ],
+  [
+    "Define the term cross-pollination",
+    "Define the term cross-pollination ",
+    "cross pollination define definition",
+    0
+  ],
+  [
+    "State what is meant by the term gamete",
+    "State what is meant by the term gamete ",
+    "gamete meaning define sex cell",
+    0
+  ],
+  [
+    "State what is meant by the term zygote",
+    "State what is meant by the term zygote ",
+    "zygote meaning define",
+    0
+  ],
+  [
+    "State what is meant by the term haploid nucleus",
+    "State what is meant by the term haploid nucleus ",
+    "haploid meaning define single set",
+    0
+  ],
+  [
+    "State what is meant by the term diploid nucleus",
+    "State what is meant by the term diploid nucleus ",
+    "diploid meaning define two sets",
+    0
+  ],
+  [
+    "State what is meant by the term germination",
+    "State what is meant by the term germination ",
+    "germination meaning define",
+    0
+  ],
+  [
+    "Describe asexual reproduction in",
+    "Describe asexual reproduction in ",
+    "asexual describe bacteria fungi plants",
+    0
+  ],
+  [
+    "Describe how the plant in Fig. ... reproduces asexually",
+    "Describe how the plant in Fig.  reproduces asexually. ",
+    "asexual plant fig describe",
+    23
+  ],
+  [
+    "State one advantage of asexual reproduction",
+    "State one advantage of asexual reproduction ",
+    "asexual advantage benefit",
+    0
+  ],
+  [
+    "State one disadvantage of asexual reproduction",
+    "State one disadvantage of asexual reproduction ",
+    "asexual disadvantage",
+    0
+  ],
+  [
+    "State one advantage of sexual reproduction",
+    "State one advantage of sexual reproduction ",
+    "sexual advantage benefit",
+    0
+  ],
+  [
+    "State one disadvantage of sexual reproduction",
+    "State one disadvantage of sexual reproduction ",
+    "sexual disadvantage",
+    0
+  ],
+  [
+    "Discuss the advantages and disadvantages of",
+    "Discuss the advantages and disadvantages of ",
+    "discuss advantages disadvantages",
+    0
+  ],
+  [
+    "to a population of a species in the wild",
+    " to a population of a species in the wild",
+    "wild population species",
+    0
+  ],
+  [
+    "to crop production",
+    " to crop production",
+    "crop crops farming agriculture",
+    0
+  ],
+  [
+    "Explain why the offspring are genetically identical",
+    "Explain why the offspring are genetically identical ",
+    "identical clones offspring asexual",
+    0
+  ],
+  [
+    "Explain why the offspring are genetically different",
+    "Explain why the offspring are genetically different ",
+    "different variation offspring sexual",
+    0
+  ],
+  [
+    "Explain how sexual reproduction helps a species to adapt to a changing environment",
+    "Explain how sexual reproduction helps a species to adapt to a changing environment ",
+    "adapt change environment variation natural selection",
+    0
+  ],
+  [
+    "Compare asexual and sexual reproduction",
+    "Compare asexual and sexual reproduction ",
+    "compare asexual sexual",
+    0
+  ],
+  [
+    "binary fission",
+    "binary fission ",
+    "bacteria divide split",
+    0
+  ],
+  [
+    "genetically identical",
+    "genetically identical ",
+    "identical clone clones",
+    0
+  ],
+  [
+    "runners, bulbs, tubers and rhizomes",
+    "runners, bulbs, tubers and rhizomes ",
+    "runner bulb tuber rhizome plants asexual",
+    0
+  ],
+  [
+    "Fig. ... shows",
+    "Fig.  shows ",
+    "fig figure diagram shows",
+    7
+  ],
+  [
+    "Fig. ... shows a section through a flower",
+    "Fig.  shows a section through a flower. ",
+    "fig figure section flower half",
+    35
+  ],
+  [
+    "Fig. ... shows a wind-pollinated flower",
+    "Fig.  shows a wind-pollinated flower. ",
+    "fig figure wind flower grass",
+    33
+  ],
+  [
+    "Table ... shows",
+    "Table  shows ",
+    "table shows results",
+    7
+  ],
+  [
+    "Name the part labelled ...",
+    "Name the part labelled . ",
+    "name label labelled part",
+    2
+  ],
+  [
+    "Name the parts labelled A to ...",
+    "Name the parts labelled A to . ",
+    "name label labelled parts",
+    2
+  ],
+  [
+    "Identify the structure labelled ...",
+    "Identify the structure labelled . ",
+    "identify label labelled structure",
+    2
+  ],
+  [
+    "State the function of the part labelled ...",
+    "State the function of the part labelled . ",
+    "function label labelled part",
+    2
+  ],
+  [
+    "State the function of the",
+    "State the function of the ",
+    "function state",
+    0
+  ],
+  [
+    "Using information from Fig. ...",
+    "Using information from Fig. , ",
+    "using information fig figure",
+    2
+  ],
+  [
+    "Use evidence from Fig. ... to",
+    "Use evidence from Fig.  to ",
+    "evidence fig figure use",
+    4
+  ],
+  [
+    "insect-pollinated flower",
+    "insect-pollinated flower ",
+    "insect pollinated flower",
+    0
+  ],
+  [
+    "wind-pollinated flower",
+    "wind-pollinated flower ",
+    "wind pollinated flower",
+    0
+  ],
+  [
+    "stamen (anther and filament)",
+    "stamen (anther and filament) ",
+    "stamen anther filament male",
+    0
+  ],
+  [
+    "carpel (stigma, style and ovary)",
+    "carpel (stigma, style and ovary) ",
+    "carpel stigma style ovary female pistil",
+    0
+  ],
+  [
+    "nectary",
+    "nectary ",
+    "nectar nectaries",
+    0
+  ],
+  [
+    "feathery stigma",
+    "feathery stigma ",
+    "feathery stigma wind",
+    0
+  ],
+  [
+    "male gamete",
+    "male gamete ",
+    "male gamete pollen nucleus",
+    0
+  ],
+  [
+    "female gamete",
+    "female gamete ",
+    "female gamete egg cell ovule",
+    0
+  ],
+  [
+    "Describe the process of pollination",
+    "Describe the process of pollination ",
+    "pollination process describe",
+    0
+  ],
+  [
+    "Describe how the flower is pollinated by insects",
+    "Describe how the flower is pollinated by insects ",
+    "insect pollinated describe",
+    0
+  ],
+  [
+    "Explain how the flower is adapted for insect pollination",
+    "Explain how the flower is adapted for insect pollination ",
+    "insect adapted adaptation",
+    0
+  ],
+  [
+    "Explain how the flower is adapted for wind pollination",
+    "Explain how the flower is adapted for wind pollination ",
+    "wind adapted adaptation",
+    0
+  ],
+  [
+    "Suggest how the flower in Fig. ... is pollinated",
+    "Suggest how the flower in Fig.  is pollinated. ",
+    "suggest pollinated fig",
+    16
+  ],
+  [
+    "Compare wind-pollinated and insect-pollinated flowers",
+    "Compare wind-pollinated and insect-pollinated flowers ",
+    "compare wind insect flowers",
+    0
+  ],
+  [
+    "Compare the pollen grains of insect-pollinated and wind-pollinated flowers",
+    "Compare the pollen grains of insect-pollinated and wind-pollinated flowers ",
+    "compare pollen grains insect wind",
+    0
+  ],
+  [
+    "State two differences between ... and ...",
+    "State two differences between  and ",
+    "differences between two",
+    5
+  ],
+  [
+    "Describe the implications to a species of self-pollination",
+    "Describe the implications to a species of self-pollination ",
+    "implications self pollination species",
+    0
+  ],
+  [
+    "Describe the implications to a species of cross-pollination",
+    "Describe the implications to a species of cross-pollination ",
+    "implications cross pollination species",
+    0
+  ],
+  [
+    "Suggest why the stigma is feathery",
+    "Suggest why the stigma is feathery ",
+    "feathery stigma wind suggest",
+    0
+  ],
+  [
+    "Suggest why the anthers hang outside the flower",
+    "Suggest why the anthers hang outside the flower ",
+    "anthers hang outside wind suggest",
+    0
+  ],
+  [
+    "Suggest why wind-pollinated flowers produce large amounts of pollen",
+    "Suggest why wind-pollinated flowers produce large amounts of pollen ",
+    "wind pollen amount large suggest",
+    0
+  ],
+  [
+    "Suggest how the flower prevents self-pollination",
+    "Suggest how the flower prevents self-pollination ",
+    "prevent self pollination suggest",
+    0
+  ],
+  [
+    "Describe the growth of the pollen tube and its role in fertilisation",
+    "Describe the growth of the pollen tube and its role in fertilisation ",
+    "pollen tube growth grow role fertilisation",
+    0
+  ],
+  [
+    "Describe how fertilisation takes place in a flowering plant",
+    "Describe how fertilisation takes place in a flowering plant ",
+    "fertilisation how plant flower",
+    0
+  ],
+  [
+    "Explain the difference between pollination and fertilisation",
+    "Explain the difference between pollination and fertilisation ",
+    "pollination fertilisation difference",
+    0
+  ],
+  [
+    "pollen nucleus",
+    "pollen nucleus ",
+    "pollen nucleus male",
+    0
+  ],
+  [
+    "ovule nucleus",
+    "ovule nucleus ",
+    "ovule nucleus female",
+    0
+  ],
+  [
+    "micropyle",
+    "micropyle ",
+    "micropyle hole ovule",
+    0
+  ],
+  [
+    "Describe what happens to the flower after fertilisation",
+    "Describe what happens to the flower after fertilisation ",
+    "after fertilisation flower changes",
+    0
+  ],
+  [
+    "State which part of the flower develops into the fruit",
+    "State which part of the flower develops into the fruit ",
+    "fruit ovary develops",
+    0
+  ],
+  [
+    "State which part of the flower develops into the seed",
+    "State which part of the flower develops into the seed ",
+    "seed ovule develops",
+    0
+  ],
+  [
+    "testa (seed coat)",
+    "testa (seed coat) ",
+    "testa seed coat",
+    0
+  ],
+  [
+    "cotyledons",
+    "cotyledons ",
+    "cotyledon seed leaf food store",
+    0
+  ],
+  [
+    "plumule and radicle",
+    "plumule and radicle ",
+    "plumule radicle shoot root embryo",
+    0
+  ],
+  [
+    "Describe how the seed is adapted for wind dispersal",
+    "Describe how the seed is adapted for wind dispersal ",
+    "wind dispersal seed adapted",
+    0
+  ],
+  [
+    "Describe how the fruit is adapted for animal dispersal",
+    "Describe how the fruit is adapted for animal dispersal ",
+    "animal dispersal fruit adapted",
+    0
+  ],
+  [
+    "Explain why seed dispersal is important",
+    "Explain why seed dispersal is important ",
+    "dispersal important why competition",
+    0
+  ],
+  [
+    "Suggest how the seed in Fig. ... is dispersed",
+    "Suggest how the seed in Fig.  is dispersed. ",
+    "dispersed seed fig suggest",
+    15
+  ],
+  [
+    "A student investigated the conditions needed for germination.",
+    "A student investigated the conditions needed for germination. ",
+    "student investigated conditions germination",
+    0
+  ],
+  [
+    "The student set up four test tubes as shown in Fig. ...",
+    "The student set up four test tubes as shown in Fig. . ",
+    "test tubes set up fig",
+    2
+  ],
+  [
+    "damp cotton wool",
+    "damp cotton wool ",
+    "damp moist wet cotton wool",
+    0
+  ],
+  [
+    "boiled, cooled water with a layer of oil",
+    "boiled, cooled water with a layer of oil ",
+    "boiled cooled water oil layer",
+    0
+  ],
+  [
+    "The tube was placed in a fridge at ... deg C",
+    "The tube was placed in a fridge at  deg C. ",
+    "fridge cold temperature",
+    8
+  ],
+  [
+    "The tubes were left for ... days",
+    "The tubes were left for  days. ",
+    "left days time",
+    7
+  ],
+  [
+    "at ... deg C",
+    " at  deg C",
+    "temperature degrees celsius",
+    6
+  ],
+  [
+    "deg C",
+    "deg C ",
+    "degrees celsius temperature",
+    0
+  ],
+  [
+    "Explain why ... is needed for germination",
+    "Explain why  is needed for germination. ",
+    "why needed germination water oxygen temperature",
+    28
+  ],
+  [
+    "State the conditions needed for germination",
+    "State the conditions needed for germination ",
+    "conditions needed germination",
+    0
+  ],
+  [
+    "Explain why light is not needed for germination",
+    "Explain why light is not needed for germination ",
+    "light not needed germination",
+    0
+  ],
+  [
+    "Explain why the seeds in tube ... did not germinate",
+    "Explain why the seeds in tube  did not germinate. ",
+    "did not germinate tube why",
+    20
+  ],
+  [
+    "Predict the result for tube ...",
+    "Predict the result for tube . ",
+    "predict result tube",
+    2
+  ],
+  [
+    "State which tube is the control",
+    "State which tube is the control ",
+    "control tube which",
+    0
+  ],
+  [
+    "Explain the purpose of the control tube",
+    "Explain the purpose of the control tube ",
+    "control purpose why",
+    0
+  ],
+  [
+    "Explain why the water was boiled and then cooled",
+    "Explain why the water was boiled and then cooled ",
+    "boiled cooled water why",
+    0
+  ],
+  [
+    "Explain why a layer of oil was added to the water",
+    "Explain why a layer of oil was added to the water ",
+    "oil layer why",
+    0
+  ],
+  [
+    "State one variable that should be kept constant",
+    "State one variable that should be kept constant ",
+    "variable constant controlled fair test",
+    0
+  ],
+  [
+    "Identify the independent variable",
+    "Identify the independent variable ",
+    "independent variable",
+    0
+  ],
+  [
+    "Identify the dependent variable",
+    "Identify the dependent variable ",
+    "dependent variable measured",
+    0
+  ],
+  [
+    "Suggest how the reliability of the results could be improved",
+    "Suggest how the reliability of the results could be improved ",
+    "reliability reliable repeat improve",
+    0
+  ],
+  [
+    "Suggest one improvement to the investigation",
+    "Suggest one improvement to the investigation ",
+    "improvement improve investigation",
+    0
+  ],
+  [
+    "Calculate the percentage of seeds that germinated",
+    "Calculate the percentage of seeds that germinated ",
+    "percentage germinated calculate",
+    0
+  ],
+  [
+    "Suggest why the seeds do not germinate in waterlogged soil",
+    "Suggest why the seeds do not germinate in waterlogged soil ",
+    "waterlogged soil oxygen suggest",
+    0
+  ],
+  [
+    "Suggest why farmers use cuttings to produce new plants",
+    "Suggest why farmers use cuttings to produce new plants ",
+    "cuttings farmers gardeners",
+    0
+  ],
+  [
+    "Suggest why a farmer might grow plants from cuttings rather than from seeds",
+    "Suggest why a farmer might grow plants from cuttings rather than from seeds ",
+    "cuttings seeds farmer rather",
+    0
+  ],
+  [
+    "Suggest why a plant that self-pollinates is less able to survive a new disease",
+    "Suggest why a plant that self-pollinates is less able to survive a new disease ",
+    "disease survive self pollination",
+    0
+  ],
+  [
+    "Suggest one advantage to the plant of self-pollination",
+    "Suggest one advantage to the plant of self-pollination ",
+    "advantage self pollination",
+    0
+  ],
+  [
+    "Suggest one disadvantage to the plant of self-pollination",
+    "Suggest one disadvantage to the plant of self-pollination ",
+    "disadvantage self pollination",
+    0
+  ],
+  [
+    "State the functions of xylem",
+    "State the functions of xylem ",
+    "xylem function functions job water mineral ions support",
+    0
+  ],
+  [
+    "State the function of phloem",
+    "State the function of phloem ",
+    "phloem function job sucrose amino acids",
+    0
+  ],
+  [
+    "Describe the structure of a xylem vessel",
+    "Describe the structure of a xylem vessel ",
+    "xylem vessel structure dead hollow lignin",
+    0
+  ],
+  [
+    "Explain how the structure of xylem vessels is related to their function",
+    "Explain how the structure of xylem vessels is related to their function ",
+    "xylem structure function related adapted",
+    0
+  ],
+  [
+    "State two differences between xylem and phloem",
+    "State two differences between xylem and phloem ",
+    "compare difference differences xylem phloem",
+    0
+  ],
+  [
+    "Name the tissue that transports water and mineral ions",
+    "Name the tissue that transports water and mineral ions ",
+    "xylem name tissue water ions",
+    0
+  ],
+  [
+    "Name the tissue that transports sucrose and amino acids",
+    "Name the tissue that transports sucrose and amino acids ",
+    "phloem name tissue sucrose amino",
+    0
+  ],
+  [
+    "phloem",
+    "phloem ",
+    "phloem sucrose tissue",
+    0
+  ],
+  [
+    "vascular bundle",
+    "vascular bundle ",
+    "vascular bundle vein bundles",
+    0
+  ],
+  [
+    "water and mineral ions",
+    "water and mineral ions ",
+    "water mineral ions xylem carries",
+    0
+  ],
+  [
+    "sucrose and amino acids",
+    "sucrose and amino acids ",
+    "sucrose amino acids phloem carries",
+    0
+  ],
+  [
+    "dead, hollow cells joined end to end",
+    "dead, hollow cells joined end to end ",
+    "dead hollow end to end xylem structure",
+    0
+  ],
+  [
+    "Name the tissue labelled",
+    "Name the tissue labelled .",
+    "name tissue labelled label diagram",
+    1
+  ],
+  [
+    "Describe the position of the xylem and phloem in a root",
+    "Describe the position of the xylem and phloem in a root ",
+    "position root xylem phloem centre",
+    0
+  ],
+  [
+    "Describe the position of the xylem and phloem in a stem",
+    "Describe the position of the xylem and phloem in a stem ",
+    "position stem xylem phloem bundles ring",
+    0
+  ],
+  [
+    "Describe the position of the xylem and phloem in a leaf",
+    "Describe the position of the xylem and phloem in a leaf ",
+    "position leaf xylem phloem vein midrib",
+    0
+  ],
+  [
+    "The diagram shows a transverse section of a",
+    "The diagram shows a transverse section of a ",
+    "diagram transverse section ts cross",
+    0
+  ],
+  [
+    "in a transverse section of the root",
+    " in a transverse section of the root",
+    "ts cross section root",
+    0
+  ],
+  [
+    "the X-shaped tissue in the centre of the root",
+    " the X-shaped tissue in the centre of the root",
+    "x star centre root xylem",
+    0
+  ],
+  [
+    "the tissue between the arms of the xylem",
+    " the tissue between the arms of the xylem",
+    "between arms phloem root",
+    0
+  ],
+  [
+    "on the outside of the vascular bundle",
+    " on the outside of the vascular bundle",
+    "outside outer bundle phloem stem",
+    0
+  ],
+  [
+    "on the inside of the vascular bundle",
+    " on the inside of the vascular bundle",
+    "inside inner bundle xylem stem",
+    0
+  ],
+  [
+    "in the midrib of the leaf",
+    " in the midrib of the leaf",
+    "midrib vein leaf",
+    0
+  ],
+  [
+    "on the upper side of the vein",
+    " on the upper side of the vein",
+    "upper vein xylem leaf",
+    0
+  ],
+  [
+    "on the lower side of the vein",
+    " on the lower side of the vein",
+    "lower vein phloem leaf",
+    0
+  ],
+  [
+    "Explain how root hair cells are adapted for absorbing water and mineral ions",
+    "Explain how root hair cells are adapted for absorbing water and mineral ions ",
+    "root hair adapted adaptation absorb",
+    0
+  ],
+  [
+    "Explain how water enters a root hair cell",
+    "Explain how water enters a root hair cell ",
+    "water enters root hair osmosis",
+    0
+  ],
+  [
+    "Explain how mineral ions are absorbed by root hair cells",
+    "Explain how mineral ions are absorbed by root hair cells ",
+    "mineral ions absorbed active transport",
+    0
+  ],
+  [
+    "Describe the pathway taken by water from the soil to the leaves",
+    "Describe the pathway taken by water from the soil to the leaves ",
+    "pathway route water soil leaves",
+    0
+  ],
+  [
+    "root hair cell -> root cortex cells -> xylem -> mesophyll cells",
+    "root hair cell -> root cortex cells -> xylem -> mesophyll cells ",
+    "pathway route sequence order water",
+    0
+  ],
+  [
+    "by osmosis",
+    " by osmosis",
+    "osmosis water",
+    0
+  ],
+  [
+    "by active transport",
+    " by active transport",
+    "active transport ions energy",
+    0
+  ],
+  [
+    "partially permeable membrane",
+    "partially permeable membrane ",
+    "partially permeable membrane selectively",
+    0
+  ],
+  [
+    "down a water potential gradient",
+    " down a water potential gradient",
+    "water potential gradient down",
+    0
+  ],
+  [
+    "against a concentration gradient",
+    " against a concentration gradient",
+    "against concentration gradient active",
+    0
+  ],
+  [
+    "Describe how you could investigate the pathway of water through a plant",
+    "Describe how you could investigate the pathway of water through a plant ",
+    "investigate pathway dye stain method",
+    0
+  ],
+  [
+    "The cut end of a celery stalk was placed in",
+    "The cut end of a celery stalk was placed in ",
+    "celery cut end placed dye",
+    0
+  ],
+  [
+    "eosin (red dye)",
+    "eosin ",
+    "eosin red dye stain",
+    0
+  ],
+  [
+    "A thin section of the stem was cut and observed",
+    "A thin section of the stem was cut and observed. ",
+    "section cut observed microscope",
+    0
+  ],
+  [
+    "Describe where the dye is seen in the cut section",
+    "Describe where the dye is seen in the cut section ",
+    "dye stain where seen section",
+    0
+  ],
+  [
+    "Define the term transpiration",
+    "Define the term transpiration ",
+    "transpiration define definition meaning",
+    0
+  ],
+  [
+    "What is meant by the term transpiration?",
+    "What is meant by the term transpiration? ",
+    "transpiration meaning what is meant",
+    0
+  ],
+  [
+    "Explain how water moves up the xylem",
+    "Explain how water moves up the xylem ",
+    "water moves up xylem pull cohesion",
+    0
+  ],
+  [
+    "Explain how the large internal surface area of the leaf affects transpiration",
+    "Explain how the large internal surface area of the leaf affects transpiration ",
+    "internal surface area mesophyll air spaces",
+    0
+  ],
+  [
+    "water vapour",
+    "water vapour ",
+    "water vapour gas",
+    0
+  ],
+  [
+    "evaporates from the surfaces of the mesophyll cells",
+    "evaporates from the surfaces of the mesophyll cells ",
+    "evaporate evaporation mesophyll surface",
+    0
+  ],
+  [
+    "into the air spaces",
+    " into the air spaces",
+    "air spaces leaf",
+    0
+  ],
+  [
+    "diffuses out through the stomata",
+    "diffuses out through the stomata ",
+    "diffuse diffusion stomata out",
+    0
+  ],
+  [
+    "mesophyll cells",
+    "mesophyll cells ",
+    "mesophyll cells spongy palisade",
+    0
+  ],
+  [
+    "transpiration stream",
+    "transpiration stream ",
+    "transpiration stream flow",
+    0
+  ],
+  [
+    "transpiration pull",
+    "transpiration pull ",
+    "transpiration pull tension",
+    0
+  ],
+  [
+    "cohesion between water molecules",
+    "cohesion between water molecules ",
+    "cohesion attraction water molecules",
+    0
+  ],
+  [
+    "Explain the effect of ... on the rate of transpiration",
+    "Explain the effect of  on the rate of transpiration.",
+    "effect factor rate template",
+    30
+  ],
+  [
+    "Explain the effect of temperature on the rate of transpiration",
+    "Explain the effect of temperature on the rate of transpiration ",
+    "temperature effect rate transpiration",
+    0
+  ],
+  [
+    "Explain the effect of humidity on the rate of transpiration",
+    "Explain the effect of humidity on the rate of transpiration ",
+    "humidity effect rate transpiration",
+    0
+  ],
+  [
+    "Explain the effect of wind speed on the rate of transpiration",
+    "Explain the effect of wind speed on the rate of transpiration ",
+    "wind speed effect rate transpiration",
+    0
+  ],
+  [
+    "Explain the effect of light intensity on the rate of transpiration",
+    "Explain the effect of light intensity on the rate of transpiration ",
+    "light intensity effect rate transpiration",
+    0
+  ],
+  [
+    "Predict and explain the effect of",
+    "Predict and explain the effect of ",
+    "predict explain effect",
+    0
+  ],
+  [
+    "Suggest why the rate of transpiration",
+    "Suggest why the rate of transpiration ",
+    "suggest why rate transpiration",
+    0
+  ],
+  [
+    "Describe and explain the results shown in the graph",
+    "Describe and explain the results shown in the graph ",
+    "describe explain results graph",
+    0
+  ],
+  [
+    "concentration gradient of water vapour",
+    "concentration gradient of water vapour ",
+    "concentration gradient water vapour diffusion",
+    0
+  ],
+  [
+    "Explain why a plant wilts",
+    "Explain why a plant wilts ",
+    "wilt wilting wilted droop",
+    0
+  ],
+  [
+    "more water is lost than is taken up",
+    "more water is lost than is taken up ",
+    "lost taken up uptake loss wilt",
+    0
+  ],
+  [
+    "flaccid",
+    "flaccid ",
+    "flaccid wilt soft",
+    0
+  ],
+  [
+    "A potometer was used to measure",
+    "A potometer was used to measure ",
+    "potometer measure used",
+    0
+  ],
+  [
+    "State what a potometer measures",
+    "State what a potometer measures ",
+    "potometer measure measures",
+    0
+  ],
+  [
+    "Explain why a potometer does not measure the rate of transpiration exactly",
+    "Explain why a potometer does not measure the rate of transpiration exactly ",
+    "potometer exact accurate uptake",
+    0
+  ],
+  [
+    "Describe how to set up a potometer",
+    "Describe how to set up a potometer ",
+    "potometer set up setup",
+    0
+  ],
+  [
+    "Explain why the shoot must be cut under water",
+    "Explain why the shoot must be cut under water ",
+    "cut under water shoot air",
+    0
+  ],
+  [
+    "Explain why the apparatus must be airtight",
+    "Explain why the apparatus must be airtight ",
+    "airtight apparatus air leak",
+    0
+  ],
+  [
+    "Explain why the leaves should be dry",
+    "Explain why the leaves should be dry ",
+    "dry leaves wet",
+    0
+  ],
+  [
+    "The air bubble moved ... mm in ... minutes",
+    "The air bubble moved  mm in  minutes. ",
+    "bubble moved distance mm minutes",
+    17
+  ],
+  [
+    "The radius of the capillary tube is ... mm",
+    "The radius of the capillary tube is  mm. ",
+    "radius capillary tube mm",
+    5
+  ],
+  [
+    "Calculate the rate of water uptake",
+    "Calculate the rate of water uptake ",
+    "calculate rate water uptake",
+    0
+  ],
+  [
+    "Calculate the volume of water taken up",
+    "Calculate the volume of water taken up ",
+    "calculate volume water taken up",
+    0
+  ],
+  [
+    "rate = distance moved / time taken",
+    "rate = distance moved / time taken ",
+    "rate distance time formula",
+    0
+  ],
+  [
+    "volume = pi x r^2 x distance moved",
+    "volume = pi x r^2 x distance moved ",
+    "volume pi r squared formula capillary",
+    0
+  ],
+  [
+    "mm per minute",
+    " mm per minute",
+    "units mm per min",
+    0
+  ],
+  [
+    "mm3 per minute",
+    " mm3 per minute",
+    "units mm3 volume per min",
+    0
+  ],
+  [
+    "State two variables that should be kept constant",
+    "State two variables that should be kept constant ",
+    "variables constant control controlled",
+    0
+  ],
+  [
+    "Explain why the readings should be repeated",
+    "Explain why the readings should be repeated ",
+    "repeat repeats readings reliable",
+    0
+  ],
+  [
+    "Suggest how the investigation could be improved",
+    "Suggest how the investigation could be improved ",
+    "improve improvement suggest investigation",
+    0
+  ],
+  [
+    "Plan an investigation into the effect of ... on transpiration",
+    "Plan an investigation into the effect of  on the rate of transpiration.",
+    "plan investigation effect",
+    30
+  ],
+  [
+    "The plant was weighed at the start and after ... hours",
+    "The plant was weighed at the start and after  hours. ",
+    "weighed mass start hours",
+    8
+  ],
+  [
+    "Calculate the percentage change in mass",
+    "Calculate the percentage change in mass ",
+    "percentage change mass calculate",
+    0
+  ],
+  [
+    "Explain why the pot was covered with a plastic bag",
+    "Explain why the pot was covered with a plastic bag ",
+    "plastic bag pot soil cover",
+    0
+  ],
+  [
+    "Leaves were coated with Vaseline on",
+    "Leaves were coated with Vaseline on ",
+    "vaseline coated grease",
+    0
+  ],
+  [
+    "Vaseline (petroleum jelly)",
+    "Vaseline ",
+    "vaseline petroleum jelly grease",
+    0
+  ],
+  [
+    "Explain the results of the experiment with Vaseline",
+    "Explain the results of the experiment with Vaseline ",
+    "vaseline results explain",
+    0
+  ],
+  [
+    "Define the term translocation",
+    "Define the term translocation ",
+    "translocation define definition meaning",
+    0
+  ],
+  [
+    "What is meant by the term translocation?",
+    "What is meant by the term translocation? ",
+    "translocation meaning what is meant",
+    0
+  ],
+  [
+    "State what is meant by a source and a sink",
+    "State what is meant by a source and a sink ",
+    "source sink meaning define",
+    0
+  ],
+  [
+    "Explain why a storage organ can act as a source and as a sink",
+    "Explain why a storage organ can act as a source and as a sink ",
+    "storage organ source sink spring summer",
+    0
+  ],
+  [
+    "from sources to sinks",
+    " from sources to sinks",
+    "sources sinks direction",
+    0
+  ],
+  [
+    "in both directions",
+    " in both directions",
+    "both directions up down phloem",
+    0
+  ],
+  [
+    "Describe how plants in dry places are adapted to reduce water loss",
+    "Describe how plants in dry places are adapted to reduce water loss ",
+    "xerophyte desert dry adapted",
+    0
+  ],
+  [
+    "Explain how ... reduces water loss",
+    "Explain how  reduces water loss.",
+    "explain how reduces water loss template",
+    20
+  ],
+  [
+    "waxy cuticle",
+    "waxy cuticle ",
+    "waxy cuticle wax",
+    0
+  ],
+  [
+    "sunken stomata",
+    "sunken stomata ",
+    "sunken stomata pits",
+    0
+  ]
+]
